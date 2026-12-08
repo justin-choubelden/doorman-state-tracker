@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-08T00:22:57.731175+00:00",
+    "lastUpdated": "2026-12-08T22:15:38.248515+00:00",
     "sources": [
       "https://ballotpedia.org/State_policies_on_cellphone_use_in_K-12_public_schools",
       "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools",
@@ -10,6 +10,17 @@
     "legiscanEnabled": true
   },
   "changelog": [
+    {
+      "timestamp": "2026-12-08T22:15:38.248515+00:00",
+      "changes": [
+        {
+          "state": "Missouri",
+          "field": "InProgress",
+          "old": "HB1698, HB2120, HB2335, HB3049, HB3068, SB1740",
+          "new": "HB1698, HB2120, HB3049, HB3068, SB1740"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-08T00:22:57.731175+00:00",
       "changes": [
@@ -9711,16 +9722,6 @@
           "lastActionDate": "2026-02-12",
           "implication": "Would require a restriction policy if passed; specific method not yet defined.",
           "url": "https://legiscan.com/MO/bill/HB1698/2026"
-        },
-        {
-          "bill": "HB2335",
-          "title": "Modifies provisions governing school employee training requirements",
-          "status": "Engrossed",
-          "progress": "Passed one chamber",
-          "lastAction": "SCS Voted Do Pass (S)",
-          "lastActionDate": "2026-04-30",
-          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
-          "url": "https://legiscan.com/MO/bill/HB2335/2026"
         }
       ],
       "Failed": [],
@@ -13498,7 +13499,7 @@
       "Massachusetts",
       "New Jersey"
     ],
-    "generatedAt": "2026-12-08T00:22:57.731175+00:00",
+    "generatedAt": "2026-12-08T22:15:38.248515+00:00",
     "note": "All five factors are fully automatic and refresh nightly - Feasibility and TAM from the classification/enrollment data above, Timing from a best-effort bill-text date scan, Go-to-Market Concentration from NCES high-school-size data (Doorman sells school by school per the investment memo, not district by district), and Legislative Direction from reading each state's most-advanced pending bill through the same physical/software keyword scan used on enacted law."
   }
 }
