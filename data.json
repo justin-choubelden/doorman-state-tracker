@@ -1,15 +1,32 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-16T04:58:11.058315+00:00",
+    "lastUpdated": "2026-12-16T20:11:33.172483+00:00",
     "sources": [
       "https://ballotpedia.org/State_policies_on_cellphone_use_in_K-12_public_schools",
       "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools",
       "https://legiscan.com/legiscan (pending/failed bills)"
     ],
-    "changeCount": 5,
+    "changeCount": 2,
     "legiscanEnabled": true
   },
   "changelog": [
+    {
+      "timestamp": "2026-12-16T20:11:33.172483+00:00",
+      "changes": [
+        {
+          "state": "Michigan",
+          "field": "InProgress",
+          "old": "HB5912, HB5913, SB0169, SB0234, SB0351, SB0860",
+          "new": "HB5912, HB5913, HB5918, SB0169, SB0234, SB0351"
+        },
+        {
+          "state": "New Hampshire",
+          "field": "InProgress",
+          "old": "HB1055, HB1129, HB1237, HB1507, HB293, HB748, SB150, SB578",
+          "new": "SB41"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-16T04:58:11.058315+00:00",
       "changes": [
@@ -9493,14 +9510,14 @@
           "url": "https://legiscan.com/MI/bill/HB5912/2025"
         },
         {
-          "bill": "SB0860",
-          "title": "Appropriations: school aid omnibus; fiscal year 2026-2027 appropriations for K-12 school aid, higher education, and community colleges; provide for. Amends secs. 11, 201 & 236 of 1979 PA 94 (MCL\u2026",
-          "status": "Engrossed",
-          "progress": "Passed one chamber",
-          "lastAction": "Referred To Committee On Appropriations",
+          "bill": "HB5918",
+          "title": "Criminal procedure: sentencing guidelines; sentencing guidelines for certain crimes; update. Amends (See bill). TIE BAR WITH: HB 5907'26, HB 5908'26, HB 5909'26, HB 5910'26, HB 5911'26, HB 5912'26\u2026",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "Bill Electronically Reproduced 04/29/2026",
           "lastActionDate": "2026-04-30",
-          "implication": "Would explicitly allow a technology/software approach if passed \u2014 favorable for Doorman.",
-          "url": "https://legiscan.com/MI/bill/SB0860/2025"
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/MI/bill/HB5918/2025"
         }
       ],
       "Failed": [],
@@ -9991,84 +10008,14 @@
       "LastChecked": "2026-12-16",
       "InProgress": [
         {
-          "bill": "HB1055",
-          "title": "Granting the state board of education rulemaking authority relative to student use of cell phones and personal communication devices in schools.",
+          "bill": "SB41",
+          "title": "Establishing a committee to study cell phone service in southwestern New Hampshire.",
           "status": "Introduced",
-          "progress": "Hearing scheduled",
-          "lastAction": "Inexpedient to Legislate: Motion Adopted Voice Vote 02/12/2026 House Journal  4 P. 2",
-          "lastActionDate": "2026-02-12",
+          "progress": "In committee",
+          "lastAction": "To Be Introduced 01/06/2027 and Referred to Commerce; Senate Journal 2",
+          "lastActionDate": "2026-12-10",
           "implication": "Would require a restriction policy if passed; specific method not yet defined.",
-          "url": "https://legiscan.com/NH/bill/HB1055/2026"
-        },
-        {
-          "bill": "HB1129",
-          "title": "Authorizing superintendents or their designee to allow limited use of personal laptops and tablets in schools and establishing that such use is exempted under school cell phone use policies.",
-          "status": "Introduced",
-          "progress": "Hearing scheduled",
-          "lastAction": "Inexpedient to Legislate: Motion Adopted DV 189-161 03/05/2026 House Journal  6 P. 70",
-          "lastActionDate": "2026-03-05",
-          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
-          "url": "https://legiscan.com/NH/bill/HB1129/2026"
-        },
-        {
-          "bill": "HB293",
-          "title": "Preventing minors from accessing obscenity on certain electronic devices with internet access.",
-          "status": "Introduced",
-          "progress": "Hearing scheduled",
-          "lastAction": "Refer for Interim Study: Motion Adopted Voice Vote 01/07/2026 House Journal  1 P. 75",
-          "lastActionDate": "2026-01-07",
-          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
-          "url": "https://legiscan.com/NH/bill/HB293/2026"
-        },
-        {
-          "bill": "SB578",
-          "title": "Relative to play-based curriculum and limitations on recess periods for pupils.",
-          "status": "Engrossed",
-          "progress": "Passed one chamber",
-          "lastAction": "Conference Committee Report: Not Filed House Journal  14",
-          "lastActionDate": "2026-06-01",
-          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
-          "url": "https://legiscan.com/NH/bill/SB578/2026"
-        },
-        {
-          "bill": "HB1237",
-          "title": "Relative to the removal of abandoned vehicles by law enforcement.",
-          "status": "Introduced",
-          "progress": "Hearing scheduled",
-          "lastAction": "Inexpedient to Legislate: Motion Adopted Voice Vote 03/05/2026 House Journal  6 P. 6",
-          "lastActionDate": "2026-03-05",
-          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
-          "url": "https://legiscan.com/NH/bill/HB1237/2026"
-        },
-        {
-          "bill": "HB1507",
-          "title": "Requiring schools to provide a minimum amount of time for recess per day.",
-          "status": "Introduced",
-          "progress": "Hearing scheduled",
-          "lastAction": "Inexpedient to Legislate: Motion Adopted Voice Vote 02/05/2026 House Journal  3 P. 9",
-          "lastActionDate": "2026-02-05",
-          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
-          "url": "https://legiscan.com/NH/bill/HB1507/2026"
-        },
-        {
-          "bill": "SB150",
-          "title": "Defining electric vehicle charging station and charging a fee for annual testing by the division of weights and measures.",
-          "status": "Engrossed",
-          "progress": "Passed one chamber",
-          "lastAction": "Inexpedient to Legislate: Motion Adopted Voice Vote 01/08/2026 House Journal  2 P. 69",
-          "lastActionDate": "2026-01-08",
-          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
-          "url": "https://legiscan.com/NH/bill/SB150/2026"
-        },
-        {
-          "bill": "HB748",
-          "title": "Establishing a local education freedom account program.",
-          "status": "Introduced",
-          "progress": "Hearing scheduled",
-          "lastAction": "Lay HB748 on Table (Rep. Noble): Motion Adopted Voice Vote 01/07/2026 House Journal  1 P. 147",
-          "lastActionDate": "2026-01-07",
-          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
-          "url": "https://legiscan.com/NH/bill/HB748/2026"
+          "url": "https://legiscan.com/NH/bill/SB41/2027"
         }
       ],
       "Failed": [],
@@ -12026,6 +11973,41 @@
       "Rank": 2
     },
     {
+      "State": "New Hampshire",
+      "WeightedScore": 3.75,
+      "Feasibility": {
+        "score": 5,
+        "auto": true
+      },
+      "Timing": {
+        "score": 4,
+        "auto": true,
+        "detectedYear": 2027,
+        "confidence": "detected"
+      },
+      "GoToMarket": {
+        "score": 2,
+        "auto": true,
+        "avgHighSchoolSize": 541,
+        "highSchoolCount": 98
+      },
+      "LegislativeDirection": {
+        "score": 5,
+        "auto": true,
+        "label": "pending bill leans open (software-friendly language or local discretion)",
+        "pendingBill": "SB41"
+      },
+      "TAM": {
+        "score": 1,
+        "auto": true,
+        "enrollment": 166594
+      },
+      "DoormanCompatibility": "Permitted",
+      "BanType": "Soft",
+      "BillNumbers": "HB 2 (2025)",
+      "Rank": 3
+    },
+    {
       "State": "Texas",
       "WeightedScore": 3.75,
       "Feasibility": {
@@ -12058,41 +12040,6 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Local discretion",
       "BillNumbers": "SB 1 (1995) HB 1481 (2025)",
-      "Rank": 3
-    },
-    {
-      "State": "New Hampshire",
-      "WeightedScore": 3.7,
-      "Feasibility": {
-        "score": 5,
-        "auto": true
-      },
-      "Timing": {
-        "score": 5,
-        "auto": true,
-        "detectedYear": 2026,
-        "confidence": "detected"
-      },
-      "GoToMarket": {
-        "score": 2,
-        "auto": true,
-        "avgHighSchoolSize": 541,
-        "highSchoolCount": 98
-      },
-      "LegislativeDirection": {
-        "score": 3,
-        "auto": true,
-        "label": "pending bill(s) found, but no text available yet to read direction",
-        "pendingBill": "HB1055"
-      },
-      "TAM": {
-        "score": 1,
-        "auto": true,
-        "enrollment": 166594
-      },
-      "DoormanCompatibility": "Permitted",
-      "BanType": "Soft",
-      "BillNumbers": "HB 2 (2025)",
       "Rank": 4
     },
     {
@@ -13578,7 +13525,7 @@
       "Massachusetts",
       "New Jersey"
     ],
-    "generatedAt": "2026-12-16T04:58:11.058315+00:00",
+    "generatedAt": "2026-12-16T20:11:33.172483+00:00",
     "note": "All five factors are fully automatic and refresh nightly - Feasibility and TAM from the classification/enrollment data above, Timing from a best-effort bill-text date scan, Go-to-Market Concentration from NCES high-school-size data (Doorman sells school by school per the investment memo, not district by district), and Legislative Direction from reading each state's most-advanced pending bill through the same physical/software keyword scan used on enacted law."
   }
 }
