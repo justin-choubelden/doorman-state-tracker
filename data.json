@@ -1,15 +1,38 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-17T17:07:55.772321+00:00",
+    "lastUpdated": "2026-12-19T15:44:02.992786+00:00",
     "sources": [
       "https://ballotpedia.org/State_policies_on_cellphone_use_in_K-12_public_schools",
       "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools",
       "https://legiscan.com/legiscan (pending/failed bills)"
     ],
-    "changeCount": 1,
+    "changeCount": 3,
     "legiscanEnabled": true
   },
   "changelog": [
+    {
+      "timestamp": "2026-12-19T15:44:02.992786+00:00",
+      "changes": [
+        {
+          "state": "New Hampshire",
+          "field": "DoormanCompatibility",
+          "old": "Permitted",
+          "new": "Restricted"
+        },
+        {
+          "state": "New Hampshire",
+          "field": "BanType",
+          "old": "Soft",
+          "new": "Hard"
+        },
+        {
+          "state": "Virginia",
+          "field": "InProgress",
+          "old": "HB30, SB29, SB30, SB375",
+          "new": "HB1600, HB30, SB29, SB30, SB375"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-17T17:07:55.772321+00:00",
       "changes": [
@@ -7872,7 +7895,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
         {
           "bill": "HB187",
@@ -7927,7 +7950,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
         {
           "bill": "SB18",
@@ -8047,7 +8070,7 @@
           "url": "https://legiscan.com/AZ"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
         {
           "bill": "SB1744",
@@ -8152,7 +8175,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [],
       "Failed": [],
       "ManuallyVerified": false,
@@ -8180,7 +8203,7 @@
           "url": "https://legiscan.com/CA"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
         {
           "bill": "SB112",
@@ -8245,7 +8268,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [],
       "Failed": [
         {
@@ -8280,7 +8303,7 @@
           "url": "https://legiscan.com/CT"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
         {
           "bill": "HB05149",
@@ -8329,7 +8352,7 @@
           "url": "https://legiscan.com/DE"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
         {
           "bill": "SB225",
@@ -8398,7 +8421,7 @@
           "url": "https://legiscan.com/FL"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
         {
           "bill": "S2500",
@@ -8504,7 +8527,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
         {
           "bill": "HB232",
@@ -8544,7 +8567,7 @@
       "ComplianceGuidance": "No",
       "Details": "No statewide legislation found in current sources.",
       "Sources": [],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
         {
           "bill": "HB1224",
@@ -8669,7 +8692,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
         {
           "bill": "H0505",
@@ -8704,7 +8727,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
         {
           "bill": "HB5468",
@@ -8809,7 +8832,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
         {
           "bill": "HB1363",
@@ -8864,7 +8887,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
         {
           "bill": "HR5",
@@ -8969,7 +8992,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
         {
           "bill": "SB281",
@@ -9054,7 +9077,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
         {
           "bill": "HB684",
@@ -9149,7 +9172,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
         {
           "bill": "HB183",
@@ -9194,7 +9217,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [],
       "Failed": [
         {
@@ -9259,7 +9282,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
         {
           "bill": "SB928",
@@ -9339,7 +9362,7 @@
       "ComplianceGuidance": "No",
       "Details": "No statewide legislation found in current sources.",
       "Sources": [],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
         {
           "bill": "S2549",
@@ -9468,7 +9491,7 @@
           "url": "https://legiscan.com/MI"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
         {
           "bill": "SB0234",
@@ -9553,7 +9576,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
         {
           "bill": "HF1800",
@@ -9643,7 +9666,7 @@
       "ComplianceGuidance": "No",
       "Details": "No statewide legislation found in current sources.",
       "Sources": [],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [],
       "Failed": [
         {
@@ -9768,7 +9791,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
         {
           "bill": "HB3049",
@@ -9838,15 +9861,15 @@
       "ComplianceGuidance": "No",
       "Details": "No statewide legislation found in current sources.",
       "Sources": [],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
         {
           "bill": "SB42",
           "title": "Prohibit distracted driving related to mobile devices (Chloe's law)",
           "status": "Introduced",
-          "progress": "Just introduced",
-          "lastAction": "(S) Introduced",
-          "lastActionDate": "2026-11-30",
+          "progress": "In committee",
+          "lastAction": "(S) Referred to Committee (S) Judiciary",
+          "lastActionDate": "2026-12-18",
           "implication": "Would require a restriction policy if passed; specific method not yet defined.",
           "url": "https://legiscan.com/MT/bill/SB42/2027"
         },
@@ -9923,7 +9946,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [],
       "Failed": [
         {
@@ -9988,7 +10011,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [],
       "Failed": [],
       "ManuallyVerified": false,
@@ -9999,10 +10022,10 @@
     },
     {
       "State": "New Hampshire",
-      "DoormanCompatibility": "Permitted",
+      "DoormanCompatibility": "Restricted",
       "LegislationStatus": "Enacted",
       "BillNumbers": "HB 2 (2025)",
-      "BanType": "Soft",
+      "BanType": "Hard",
       "Funding": "Funded",
       "ComplianceGuidance": "No",
       "Details": "School boards and charter school boards of trustees must adopt a policy prohibiting students\u2019 use of a personal communication device from when the first bell rings to start instructional time until the dismissal bell rings to end the academic school day, with specified exceptions.",
@@ -10016,7 +10039,7 @@
           "url": "https://legiscan.com/NH"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
         {
           "bill": "SB41",
@@ -10051,7 +10074,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
         {
           "bill": "S1182",
@@ -10177,7 +10200,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
         {
           "bill": "SB23",
@@ -10262,7 +10285,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
         {
           "bill": "S02539",
@@ -10387,7 +10410,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
         {
           "bill": "S526",
@@ -10472,7 +10495,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
         {
           "bill": "SB2300",
@@ -10527,7 +10550,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
         {
           "bill": "HB775",
@@ -10622,7 +10645,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
         {
           "bill": "HB4340",
@@ -10717,7 +10740,7 @@
           "url": "https://legiscan.com/OR"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [],
       "Failed": [
         {
@@ -10762,7 +10785,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
         {
           "bill": "HB830",
@@ -10877,7 +10900,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
         {
           "bill": "S2220",
@@ -10962,7 +10985,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
         {
           "bill": "S0065",
@@ -11067,7 +11090,7 @@
           "url": "https://legiscan.com/SD"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
         {
           "bill": "SB198",
@@ -11152,7 +11175,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
         {
           "bill": "HB0013",
@@ -11251,7 +11274,7 @@
           "url": "https://legiscan.com/TX"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
         {
           "bill": "SB176",
@@ -11376,7 +11399,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [],
       "Failed": [
         {
@@ -11411,7 +11434,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
         {
           "bill": "H0054",
@@ -11486,8 +11509,18 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
+        {
+          "bill": "HB1600",
+          "title": "Budget Bill. Amends items of and adds items to Chapter 1 of the Acts of Assembly of 2026, Special Session I.",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "Referred to Committee on Appropriations",
+          "lastActionDate": "2026-12-17",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/VA/bill/HB1600/2027"
+        },
         {
           "bill": "HB30",
           "title": "Budget Bill. Provides for all appropriations of the Budget submitted by the Governor of Virginia in accordance with the provisions of \u00c2\u00a7 2.2-1509 of the Code of Virginia, and provides a portion of\u2026",
@@ -11551,7 +11584,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
         {
           "bill": "HB2127",
@@ -11616,7 +11649,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
         {
           "bill": "SB473",
@@ -11731,7 +11764,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [],
       "Failed": [
         {
@@ -11836,7 +11869,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [],
       "Failed": [
         {
@@ -11891,7 +11924,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-17",
+      "LastChecked": "2026-12-19",
       "InProgress": [
         {
           "bill": "PR26-0748",
@@ -11984,41 +12017,6 @@
       "Rank": 2
     },
     {
-      "State": "New Hampshire",
-      "WeightedScore": 3.75,
-      "Feasibility": {
-        "score": 5,
-        "auto": true
-      },
-      "Timing": {
-        "score": 4,
-        "auto": true,
-        "detectedYear": 2027,
-        "confidence": "detected"
-      },
-      "GoToMarket": {
-        "score": 2,
-        "auto": true,
-        "avgHighSchoolSize": 541,
-        "highSchoolCount": 98
-      },
-      "LegislativeDirection": {
-        "score": 5,
-        "auto": true,
-        "label": "pending bill leans open (software-friendly language or local discretion)",
-        "pendingBill": "SB41"
-      },
-      "TAM": {
-        "score": 1,
-        "auto": true,
-        "enrollment": 166594
-      },
-      "DoormanCompatibility": "Permitted",
-      "BanType": "Soft",
-      "BillNumbers": "HB 2 (2025)",
-      "Rank": 3
-    },
-    {
       "State": "Texas",
       "WeightedScore": 3.75,
       "Feasibility": {
@@ -12051,7 +12049,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Local discretion",
       "BillNumbers": "SB 1 (1995) HB 1481 (2025)",
-      "Rank": 4
+      "Rank": 3
     },
     {
       "State": "Delaware",
@@ -12086,7 +12084,7 @@
       "DoormanCompatibility": "Permitted",
       "BanType": "Local discretion",
       "BillNumbers": "SB 326 (2024) SB 106 (2026)",
-      "Rank": 5
+      "Rank": 4
     },
     {
       "State": "Pennsylvania",
@@ -12121,7 +12119,7 @@
       "DoormanCompatibility": "Permitted",
       "BanType": "Soft",
       "BillNumbers": "SB 700 (2024) SB 1014 (2026)",
-      "Rank": 6
+      "Rank": 5
     },
     {
       "State": "Washington",
@@ -12156,7 +12154,7 @@
       "DoormanCompatibility": "No Law",
       "BanType": "Local discretion",
       "BillNumbers": "HB 1841 (1997) SB 5346 (2026)",
-      "Rank": 7
+      "Rank": 6
     },
     {
       "State": "Iowa",
@@ -12191,7 +12189,7 @@
       "DoormanCompatibility": "No Law",
       "BanType": "Local discretion",
       "BillNumbers": "HB 782 (2025)",
-      "Rank": 8
+      "Rank": 7
     },
     {
       "State": "California",
@@ -12226,7 +12224,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Local discretion",
       "BillNumbers": "AB 272 (2019) AB 3216 (2024) AB 962 (2025)",
-      "Rank": 9
+      "Rank": 8
     },
     {
       "State": "Mississippi",
@@ -12261,7 +12259,7 @@
       "DoormanCompatibility": "No Law",
       "BanType": "None",
       "BillNumbers": "\u2014",
-      "Rank": 10
+      "Rank": 9
     },
     {
       "State": "Vermont",
@@ -12296,7 +12294,7 @@
       "DoormanCompatibility": "Permitted",
       "BanType": "Soft",
       "BillNumbers": "HB 480 (2025)",
-      "Rank": 11
+      "Rank": 10
     },
     {
       "State": "Maryland",
@@ -12331,7 +12329,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "HB 525 (2026)",
-      "Rank": 12
+      "Rank": 11
     },
     {
       "State": "North Carolina",
@@ -12366,7 +12364,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Local discretion",
       "BillNumbers": "HB 959 (2025)",
-      "Rank": 13
+      "Rank": 12
     },
     {
       "State": "Ohio",
@@ -12401,7 +12399,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Local discretion",
       "BillNumbers": "HB 250 (2024) HB 96 (2025)",
-      "Rank": 14
+      "Rank": 13
     },
     {
       "State": "Oklahoma",
@@ -12436,7 +12434,7 @@
       "DoormanCompatibility": "Permitted",
       "BanType": "Soft",
       "BillNumbers": "SB 139 (2025) SB 1129 (2025) HB 1276 (2026)",
-      "Rank": 15
+      "Rank": 14
     },
     {
       "State": "Colorado",
@@ -12471,7 +12469,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Local discretion",
       "BillNumbers": "HB 1135 (2025)",
-      "Rank": 16
+      "Rank": 15
     },
     {
       "State": "Montana",
@@ -12506,7 +12504,7 @@
       "DoormanCompatibility": "No Law",
       "BanType": "None",
       "BillNumbers": "\u2014",
-      "Rank": 17
+      "Rank": 16
     },
     {
       "State": "North Dakota",
@@ -12541,7 +12539,7 @@
       "DoormanCompatibility": "Permitted",
       "BanType": "Soft",
       "BillNumbers": "HB 1160 (2025) SB 2354 (2025)",
-      "Rank": 18
+      "Rank": 17
     },
     {
       "State": "Virginia",
@@ -12566,7 +12564,7 @@
         "score": 3,
         "auto": true,
         "label": "pending bill(s) found, but no text available yet to read direction",
-        "pendingBill": "HB30"
+        "pendingBill": "HB1600"
       },
       "TAM": {
         "score": 3,
@@ -12576,7 +12574,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "HB 1961 (2025) SB 108 (2026)",
-      "Rank": 19
+      "Rank": 18
     },
     {
       "State": "Kentucky",
@@ -12611,7 +12609,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "HB 266 (2000) HB 208 (2025)",
-      "Rank": 20
+      "Rank": 19
     },
     {
       "State": "South Carolina",
@@ -12646,7 +12644,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "HB 5100 (2024) HB 4025 (2025) HB 5126 (2026)",
-      "Rank": 21
+      "Rank": 20
     },
     {
       "State": "Utah",
@@ -12681,7 +12679,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "SB 178 (2025) SB 69 (2026)",
-      "Rank": 22
+      "Rank": 21
     },
     {
       "State": "Michigan",
@@ -12716,7 +12714,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Local discretion",
       "BillNumbers": "HB 4141 (2026)",
-      "Rank": 23
+      "Rank": 22
     },
     {
       "State": "Hawaii",
@@ -12751,7 +12749,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "\u2014",
-      "Rank": 24
+      "Rank": 23
     },
     {
       "State": "Illinois",
@@ -12786,7 +12784,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Local discretion",
       "BillNumbers": "SB 2427 (2026)",
-      "Rank": 25
+      "Rank": 24
     },
     {
       "State": "Indiana",
@@ -12821,7 +12819,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "SB 185 (2024) SB 78 (2026)",
-      "Rank": 26
+      "Rank": 25
     },
     {
       "State": "Nevada",
@@ -12856,7 +12854,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "AB 138 (2003) SB 444 (2025)",
-      "Rank": 27
+      "Rank": 26
     },
     {
       "State": "Tennessee",
@@ -12891,7 +12889,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "HB 932 (2025)",
-      "Rank": 28
+      "Rank": 27
     },
     {
       "State": "Alabama",
@@ -12926,7 +12924,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "HB 166 (2025)",
-      "Rank": 29
+      "Rank": 28
     },
     {
       "State": "Connecticut",
@@ -12961,7 +12959,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "SB00004",
-      "Rank": 30
+      "Rank": 29
     },
     {
       "State": "Minnesota",
@@ -12996,7 +12994,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "SB 3567 (2024)",
-      "Rank": 31
+      "Rank": 30
     },
     {
       "State": "Missouri",
@@ -13031,7 +13029,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "SB 68 (2025)",
-      "Rank": 32
+      "Rank": 31
     },
     {
       "State": "Oregon",
@@ -13066,7 +13064,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "HB4070",
-      "Rank": 33
+      "Rank": 32
     },
     {
       "State": "Wisconsin",
@@ -13101,7 +13099,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "AB 2 (2025)",
-      "Rank": 34
+      "Rank": 33
     },
     {
       "State": "Alaska",
@@ -13136,7 +13134,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "HB 57 (2025)",
-      "Rank": 35
+      "Rank": 34
     },
     {
       "State": "Arkansas",
@@ -13171,7 +13169,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "HB 1015 (2013) SB 142 (2025)",
-      "Rank": 36
+      "Rank": 35
     },
     {
       "State": "Idaho",
@@ -13206,7 +13204,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "SB 1032 (2025)",
-      "Rank": 37
+      "Rank": 36
     },
     {
       "State": "Kansas",
@@ -13241,7 +13239,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "HB 2299 (2026)",
-      "Rank": 38
+      "Rank": 37
     },
     {
       "State": "Maine",
@@ -13276,7 +13274,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "HB 809 (2025) HB 1491 (2026)",
-      "Rank": 39
+      "Rank": 38
     },
     {
       "State": "New Mexico",
@@ -13311,7 +13309,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "SB 11 (2025)",
-      "Rank": 40
+      "Rank": 39
     },
     {
       "State": "Rhode Island",
@@ -13346,7 +13344,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "HB 5598 (2025)",
-      "Rank": 41
+      "Rank": 40
     },
     {
       "State": "West Virginia",
@@ -13381,7 +13379,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "HB 2003 (2025)",
-      "Rank": 42
+      "Rank": 41
     },
     {
       "State": "Wyoming",
@@ -13416,7 +13414,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "SB 35 (2026)",
-      "Rank": 43
+      "Rank": 42
     },
     {
       "State": "District of Columbia",
@@ -13451,7 +13449,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "B 73 (2025)",
-      "Rank": 44
+      "Rank": 43
     },
     {
       "State": "Nebraska",
@@ -13486,7 +13484,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "LB 140 (2025)",
-      "Rank": 45
+      "Rank": 44
     },
     {
       "State": "South Dakota",
@@ -13521,7 +13519,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "HB1007",
-      "Rank": 46
+      "Rank": 45
     }
   ],
   "targetStatesMeta": {
@@ -13536,7 +13534,7 @@
       "Massachusetts",
       "New Jersey"
     ],
-    "generatedAt": "2026-12-17T17:07:55.772321+00:00",
+    "generatedAt": "2026-12-19T15:44:02.992786+00:00",
     "note": "All five factors are fully automatic and refresh nightly - Feasibility and TAM from the classification/enrollment data above, Timing from a best-effort bill-text date scan, Go-to-Market Concentration from NCES high-school-size data (Doorman sells school by school per the investment memo, not district by district), and Legislative Direction from reading each state's most-advanced pending bill through the same physical/software keyword scan used on enacted law."
   }
 }
