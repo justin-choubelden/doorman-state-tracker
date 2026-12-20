@@ -1,15 +1,26 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-19T15:44:02.992786+00:00",
+    "lastUpdated": "2026-12-20T15:59:11.409419+00:00",
     "sources": [
       "https://ballotpedia.org/State_policies_on_cellphone_use_in_K-12_public_schools",
       "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools",
       "https://legiscan.com/legiscan (pending/failed bills)"
     ],
-    "changeCount": 3,
+    "changeCount": 1,
     "legiscanEnabled": true
   },
   "changelog": [
+    {
+      "timestamp": "2026-12-20T15:59:11.409419+00:00",
+      "changes": [
+        {
+          "state": "Virginia",
+          "field": "InProgress",
+          "old": "HB1600, HB30, SB29, SB30, SB375",
+          "new": "HB1600, HB30, SB29, SB30, SB375, SB900"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-19T15:44:02.992786+00:00",
       "changes": [
@@ -7895,7 +7906,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "HB187",
@@ -7950,7 +7961,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "SB18",
@@ -8070,7 +8081,7 @@
           "url": "https://legiscan.com/AZ"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "SB1744",
@@ -8175,7 +8186,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [],
       "Failed": [],
       "ManuallyVerified": false,
@@ -8203,7 +8214,7 @@
           "url": "https://legiscan.com/CA"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "SB112",
@@ -8268,7 +8279,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [],
       "Failed": [
         {
@@ -8303,7 +8314,7 @@
           "url": "https://legiscan.com/CT"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "HB05149",
@@ -8352,7 +8363,7 @@
           "url": "https://legiscan.com/DE"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "SB225",
@@ -8421,7 +8432,7 @@
           "url": "https://legiscan.com/FL"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "S2500",
@@ -8527,7 +8538,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "HB232",
@@ -8567,7 +8578,7 @@
       "ComplianceGuidance": "No",
       "Details": "No statewide legislation found in current sources.",
       "Sources": [],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "HB1224",
@@ -8692,7 +8703,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "H0505",
@@ -8727,7 +8738,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "HB5468",
@@ -8832,7 +8843,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "HB1363",
@@ -8887,7 +8898,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "HR5",
@@ -8992,7 +9003,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "SB281",
@@ -9077,7 +9088,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "HB684",
@@ -9172,7 +9183,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "HB183",
@@ -9217,7 +9228,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [],
       "Failed": [
         {
@@ -9282,7 +9293,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "SB928",
@@ -9362,7 +9373,7 @@
       "ComplianceGuidance": "No",
       "Details": "No statewide legislation found in current sources.",
       "Sources": [],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "S2549",
@@ -9491,7 +9502,7 @@
           "url": "https://legiscan.com/MI"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "SB0234",
@@ -9576,7 +9587,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "HF1800",
@@ -9666,7 +9677,7 @@
       "ComplianceGuidance": "No",
       "Details": "No statewide legislation found in current sources.",
       "Sources": [],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [],
       "Failed": [
         {
@@ -9791,7 +9802,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "HB3049",
@@ -9861,7 +9872,7 @@
       "ComplianceGuidance": "No",
       "Details": "No statewide legislation found in current sources.",
       "Sources": [],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "SB42",
@@ -9946,7 +9957,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [],
       "Failed": [
         {
@@ -10011,7 +10022,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [],
       "Failed": [],
       "ManuallyVerified": false,
@@ -10039,7 +10050,7 @@
           "url": "https://legiscan.com/NH"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "SB41",
@@ -10074,7 +10085,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "S1182",
@@ -10200,7 +10211,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "SB23",
@@ -10285,7 +10296,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "S02539",
@@ -10410,7 +10421,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "S526",
@@ -10495,7 +10506,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "SB2300",
@@ -10550,7 +10561,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "HB775",
@@ -10645,7 +10656,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "HB4340",
@@ -10740,7 +10751,7 @@
           "url": "https://legiscan.com/OR"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [],
       "Failed": [
         {
@@ -10785,7 +10796,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "HB830",
@@ -10900,7 +10911,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "S2220",
@@ -10985,7 +10996,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "S0065",
@@ -11090,7 +11101,7 @@
           "url": "https://legiscan.com/SD"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "SB198",
@@ -11175,7 +11186,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "HB0013",
@@ -11274,7 +11285,7 @@
           "url": "https://legiscan.com/TX"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "SB176",
@@ -11399,7 +11410,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [],
       "Failed": [
         {
@@ -11434,7 +11445,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "H0054",
@@ -11509,7 +11520,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "HB1600",
@@ -11520,6 +11531,16 @@
           "lastActionDate": "2026-12-17",
           "implication": "Would require a restriction policy if passed; specific method not yet defined.",
           "url": "https://legiscan.com/VA/bill/HB1600/2027"
+        },
+        {
+          "bill": "SB900",
+          "title": "Budget Bill. Amends items of and adds items to Chapter 1 of the Acts of Assembly of 2026, Special Session I.",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "Referred to Committee on Finance and Appropriations",
+          "lastActionDate": "2026-12-17",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/VA/bill/SB900/2027"
         },
         {
           "bill": "HB30",
@@ -11584,7 +11605,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "HB2127",
@@ -11649,7 +11670,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "SB473",
@@ -11764,7 +11785,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [],
       "Failed": [
         {
@@ -11869,7 +11890,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [],
       "Failed": [
         {
@@ -11924,7 +11945,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-19",
+      "LastChecked": "2026-12-20",
       "InProgress": [
         {
           "bill": "PR26-0748",
@@ -13534,7 +13555,7 @@
       "Massachusetts",
       "New Jersey"
     ],
-    "generatedAt": "2026-12-19T15:44:02.992786+00:00",
+    "generatedAt": "2026-12-20T15:59:11.409419+00:00",
     "note": "All five factors are fully automatic and refresh nightly - Feasibility and TAM from the classification/enrollment data above, Timing from a best-effort bill-text date scan, Go-to-Market Concentration from NCES high-school-size data (Doorman sells school by school per the investment memo, not district by district), and Legislative Direction from reading each state's most-advanced pending bill through the same physical/software keyword scan used on enacted law."
   }
 }
