@@ -1,15 +1,146 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-30T22:04:44.296214+00:00",
+    "lastUpdated": "2027-01-01T18:46:00.671793+00:00",
     "sources": [
       "https://ballotpedia.org/State_policies_on_cellphone_use_in_K-12_public_schools",
       "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools",
       "https://legiscan.com/legiscan (pending/failed bills)"
     ],
-    "changeCount": 0,
+    "changeCount": 21,
     "legiscanEnabled": true
   },
   "changelog": [
+    {
+      "timestamp": "2027-01-01T18:46:00.671793+00:00",
+      "changes": [
+        {
+          "state": "California",
+          "field": "Funding",
+          "old": "Unfunded",
+          "new": "Funded"
+        },
+        {
+          "state": "Florida",
+          "field": "Funding",
+          "old": "Unfunded",
+          "new": "Funded"
+        },
+        {
+          "state": "Florida",
+          "field": "InProgress",
+          "old": "none",
+          "new": "H0017, H0021, H0085, S0106, S0114"
+        },
+        {
+          "state": "Illinois",
+          "field": "InProgress",
+          "old": "none",
+          "new": "HB1067, HB1221, HB1232, HB1343, HB5468, SB0298, SB1222, SB3171"
+        },
+        {
+          "state": "Indiana",
+          "field": "InProgress",
+          "old": "none",
+          "new": "HB1034, HB1058, SB0023"
+        },
+        {
+          "state": "Massachusetts",
+          "field": "InProgress",
+          "old": "none",
+          "new": "H363, H4745, H574, H666, H715, H720, S2549, S323, S3315, S335"
+        },
+        {
+          "state": "Michigan",
+          "field": "InProgress",
+          "old": "none",
+          "new": "HB5913, HB5918, SB0169, SB0234, SB0351, SB0860"
+        },
+        {
+          "state": "Montana",
+          "field": "InProgress",
+          "old": "none",
+          "new": "HB101, HB120, HB141, HB153, HB184, HJ2, SB42, SB92, SR1, SR5"
+        },
+        {
+          "state": "New Hampshire",
+          "field": "DoormanCompatibility",
+          "old": "Ambiguous",
+          "new": "Permitted"
+        },
+        {
+          "state": "New Hampshire",
+          "field": "Funding",
+          "old": "Unfunded",
+          "new": "Funded"
+        },
+        {
+          "state": "New Hampshire",
+          "field": "InProgress",
+          "old": "none",
+          "new": "HB266, SB41"
+        },
+        {
+          "state": "New Jersey",
+          "field": "InProgress",
+          "old": "none",
+          "new": "A1221, A4268, A5460, A959, S100, S1182, S2822, S53, S997"
+        },
+        {
+          "state": "New Jersey",
+          "field": "Failed",
+          "old": "none",
+          "new": "A3517"
+        },
+        {
+          "state": "New York",
+          "field": "InProgress",
+          "old": "none",
+          "new": "A00028, S00037, S00229"
+        },
+        {
+          "state": "Ohio",
+          "field": "InProgress",
+          "old": "none",
+          "new": "HB120, HB203, HB258, HB463, HB775, HB82, SB86"
+        },
+        {
+          "state": "Oklahoma",
+          "field": "InProgress",
+          "old": "none",
+          "new": "HB1010, SB105, SB129, SB131, SB134, SB247, SB250, SB257, SB283"
+        },
+        {
+          "state": "Pennsylvania",
+          "field": "InProgress",
+          "old": "none",
+          "new": "HB1188, HB1649, HB1814, HB1982, HB20, HB2512, HB634, HB830, SB962"
+        },
+        {
+          "state": "Tennessee",
+          "field": "InProgress",
+          "old": "none",
+          "new": "SB0007"
+        },
+        {
+          "state": "Texas",
+          "field": "InProgress",
+          "old": "none",
+          "new": "HB1396, HB1607, HB355, HB455, HB761, HB963, SB176, SB436, SB94, SB98"
+        },
+        {
+          "state": "Virginia",
+          "field": "InProgress",
+          "old": "none",
+          "new": "HB1600, HB271, HB368, HB548, SB265, SB356, SB376, SB615, SB900, SB901"
+        },
+        {
+          "state": "District of Columbia",
+          "field": "InProgress",
+          "old": "none",
+          "new": "PR26-0748"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-21T20:06:39.694078+00:00",
       "changes": [
@@ -8331,7 +8462,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-30",
+      "LastChecked": "2027-01-01",
       "InProgress": [],
       "Failed": [],
       "ManuallyVerified": false,
@@ -8355,7 +8486,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-30",
+      "LastChecked": "2027-01-01",
       "InProgress": [],
       "Failed": [],
       "ManuallyVerified": false,
@@ -8379,7 +8510,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-30",
+      "LastChecked": "2027-01-01",
       "InProgress": [],
       "Failed": [],
       "ManuallyVerified": false,
@@ -8403,7 +8534,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-30",
+      "LastChecked": "2027-01-01",
       "InProgress": [],
       "Failed": [],
       "ManuallyVerified": false,
@@ -8418,21 +8549,25 @@
       "LegislationStatus": "Enacted",
       "BillNumbers": "AB 272 (2019) AB 3216 (2024) AB 962 (2025)",
       "BanType": "Local discretion",
-      "Funding": "Unfunded",
+      "Funding": "Funded",
       "ComplianceGuidance": "No",
       "Details": "School district governing bodies, county offices of education, and charter schools must adopt a policy limiting or prohibiting students' use of smartphones while at a school site or while under the supervision and control of an employee, with specified exceptions.",
       "Sources": [
         {
           "name": "NCSL",
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
+        },
+        {
+          "name": "Full bill text (LegiScan)",
+          "url": "https://legiscan.com/CA"
         }
       ],
-      "LastChecked": "2026-12-30",
+      "LastChecked": "2027-01-01",
       "InProgress": [],
       "Failed": [],
       "ManuallyVerified": true,
       "VerificationNote": "AB 3216 (the Phone-Free Schools Act, signed Sept 2024, compliance deadline July 1, 2026) requires every district, county office of education, and charter school to adopt a policy limiting or prohibiting student smartphone use - but the law explicitly leaves the compliance METHOD to local school boards, ranging from Yondr-style pouches to simply requiring phones be off and zipped in a backpack. Because software solutions aren't precluded, this doesn't meet the bar for a hard physical-storage mandate. The keyword classifier previously misread this as Restricted, almost certainly because the actual bill text lists a locked pouch as one EXAMPLE compliant method rather than a requirement - exactly the 'optional, not mandatory' case the classifier's negation/optionality scan is meant to catch. Overriding directly here in case that scan still doesn't fully resolve it against this bill's specific phrasing. Source: Governor of California press release (gov.ca.gov, Sept 2024); Fox 11 LA and KTLA coverage of the July 2026 compliance deadline.",
-      "FullTextChecked": false,
+      "FullTextChecked": true,
       "LegiScanGapFill": false,
       "OverrideNeedsReview": true
     },
@@ -8451,7 +8586,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-30",
+      "LastChecked": "2027-01-01",
       "InProgress": [],
       "Failed": [],
       "ManuallyVerified": true,
@@ -8470,7 +8605,7 @@
       "ComplianceGuidance": "No",
       "Details": "No statewide legislation found in current sources.",
       "Sources": [],
-      "LastChecked": "2026-12-30",
+      "LastChecked": "2027-01-01",
       "InProgress": [],
       "Failed": [],
       "ManuallyVerified": false,
@@ -8494,7 +8629,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-30",
+      "LastChecked": "2027-01-01",
       "InProgress": [],
       "Failed": [],
       "ManuallyVerified": false,
@@ -8509,21 +8644,76 @@
       "LegislationStatus": "Enacted",
       "BillNumbers": "SB 184 (2004) HB 379 (2023) HB 1105 (2025)",
       "BanType": "Local discretion",
-      "Funding": "Unfunded",
+      "Funding": "Funded",
       "ComplianceGuidance": "Yes",
       "Details": "District school boards must adopt student code of conduct rules prohibiting elementary and middle school students\u2019 use of a wireless communications device during\u202fthe school day, and high school students\u2019 use during instructional time, with specified exceptions. The department of education must provide a report that includes a model policy.",
       "Sources": [
         {
           "name": "NCSL",
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
+        },
+        {
+          "name": "Full bill text (LegiScan)",
+          "url": "https://legiscan.com/FL"
         }
       ],
-      "LastChecked": "2026-12-30",
-      "InProgress": [],
+      "LastChecked": "2027-01-01",
+      "InProgress": [
+        {
+          "bill": "H0017",
+          "title": "Provides requirements for operation of electric bicycles; provides penalties.",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "Now in Economic Infrastructure Subcommittee",
+          "lastActionDate": "2026-12-29",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/FL/bill/H0017/2027"
+        },
+        {
+          "bill": "S0106",
+          "title": "Defining the term \"electric motorcycle\"; requiring a person operating an electric bicycle to yield the right-of-way to pedestrians and give an audible signal under certain circumstances; prohibiting\u2026",
+          "status": "Introduced",
+          "progress": "Introduced",
+          "lastAction": "Filed",
+          "lastActionDate": "2026-12-15",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/FL/bill/S0106/2027"
+        },
+        {
+          "bill": "H0021",
+          "title": "Requires parental consent for minor's treatment for certain diseases; revises informed consent requirements; requires consent from parent or guardian for certain services provided by mobile response\u2026",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "Now in Health & Human Services Committee",
+          "lastActionDate": "2026-12-29",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/FL/bill/H0021/2027"
+        },
+        {
+          "bill": "H0085",
+          "title": "Authorizes person to openly carry weapon or firearm under certain circumstances; provides that certain persons must carry valid identification when openly carrying weapon or firearm & must display\u2026",
+          "status": "Introduced",
+          "progress": "Introduced",
+          "lastAction": "Withdrawn prior to introduction",
+          "lastActionDate": "2026-12-30",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/FL/bill/H0085/2027"
+        },
+        {
+          "bill": "S0114",
+          "title": "Revising requirements for the provision of maternal health and contraceptive information and services to minors; requiring consent from a parent or guardian for certain services provided by a mobile\u2026",
+          "status": "Introduced",
+          "progress": "Introduced",
+          "lastAction": "Filed",
+          "lastActionDate": "2026-12-21",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/FL/bill/S0114/2027"
+        }
+      ],
       "Failed": [],
       "ManuallyVerified": true,
       "VerificationNote": "HB 1105 (effective 2025-26 school year) bans phone use K-8 bell-to-bell and during HS instructional time, but doesn't mandate a storage method - Lee County requires phones zipped in backpacks (no locked container), while Escambia County evaluated and rejected Yondr pouches as cost-prohibitive. Source: NorthEscambia.com, WINK News coverage, 2025-2026.",
-      "FullTextChecked": false,
+      "FullTextChecked": true,
       "LegiScanGapFill": false,
       "OverrideNeedsReview": true
     },
@@ -8542,7 +8732,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-30",
+      "LastChecked": "2027-01-01",
       "InProgress": [],
       "Failed": [],
       "ManuallyVerified": true,
@@ -8561,7 +8751,7 @@
       "ComplianceGuidance": "No",
       "Details": "No statewide legislation found in current sources.",
       "Sources": [],
-      "LastChecked": "2026-12-30",
+      "LastChecked": "2027-01-01",
       "InProgress": [],
       "Failed": [],
       "ManuallyVerified": true,
@@ -8585,7 +8775,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-30",
+      "LastChecked": "2027-01-01",
       "InProgress": [],
       "Failed": [],
       "ManuallyVerified": false,
@@ -8609,8 +8799,89 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-30",
-      "InProgress": [],
+      "LastChecked": "2027-01-01",
+      "InProgress": [
+        {
+          "bill": "HB5468",
+          "title": "Amends the Community Emergency Services and Support Act. Replaces all references to the Division of Mental Health of the Department of Human Services with the Department of Human Services throughout\u2026",
+          "status": "Introduced",
+          "progress": "Cleared committee",
+          "lastAction": "Added Co-Sponsor Rep. Kevin John Olickal",
+          "lastActionDate": "2026-05-15",
+          "implication": "Would require physical device storage if passed \u2014 incompatible with a software-only approach.",
+          "url": "https://legiscan.com/IL/bill/HB5468/2025"
+        },
+        {
+          "bill": "HB1221",
+          "title": "Repeals the Firearm Owners Identification Card Act. Amends various Acts to make conforming changes. Effective immediately.",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "Referred to Rules Committee",
+          "lastActionDate": "2025-01-09",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/IL/bill/HB1221/2025"
+        },
+        {
+          "bill": "HB1232",
+          "title": "Repeals the Firearm Owners Identification Card Act. Amends various Acts to make conforming changes. Effective immediately.",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "Referred to Rules Committee",
+          "lastActionDate": "2025-01-28",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/IL/bill/HB1232/2025"
+        },
+        {
+          "bill": "HB1343",
+          "title": "Repeals the Firearm Owners Identification Card Act. Amends various Acts to make conforming changes. Effective immediately.",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "Added Co-Sponsor Rep. Blaine Wilhour",
+          "lastActionDate": "2025-10-10",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/IL/bill/HB1343/2025"
+        },
+        {
+          "bill": "SB0298",
+          "title": "Repeals the Firearm Owners Identification Card Act. Amends various Acts to make conforming changes. Effective immediately.",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "Added as Co-Sponsor Sen. Terri Bryant",
+          "lastActionDate": "2025-05-30",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/IL/bill/SB0298/2025"
+        },
+        {
+          "bill": "SB1222",
+          "title": "Repeals the Firearm Owners Identification Card Act. Amends various Acts to make conforming changes. Effective January 1, 2026.",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "Added as Co-Sponsor Sen. Terri Bryant",
+          "lastActionDate": "2025-05-30",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/IL/bill/SB1222/2025"
+        },
+        {
+          "bill": "HB1067",
+          "title": "Repeals the Firearm Owners Identification Card Act. Amends various Acts to make conforming changes. Effective immediately.",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "Added Co-Sponsor Rep. Scott Doody",
+          "lastActionDate": "2026-07-15",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/IL/bill/HB1067/2025"
+        },
+        {
+          "bill": "SB3171",
+          "title": "Repeals the Firearm Owners Identification Card Act. Amends various Acts to make conforming changes. Effective immediately.",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "Added as Co-Sponsor Sen. Terri Bryant",
+          "lastActionDate": "2026-06-30",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/IL/bill/SB3171/2025"
+        }
+      ],
       "Failed": [],
       "ManuallyVerified": true,
       "VerificationNote": "SB 2427, signed by Gov. Pritzker July 28, 2026, requires a bell-to-bell policy for grades K-8 (high schools have the option to restrict instructional-time use). ISBE's template policy is due Sept 1, 2026 and full implementation isn't required until the 2027-28 school year - no statewide storage method specified. This is a very recent law that may not yet be reflected in NCSL/Ballotpedia; added as an override so it isn't missed or misclassified in the meantime. Source: Fox2Now, CBS Chicago, Capitol News Illinois, July 2026.",
@@ -8633,8 +8904,39 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-30",
-      "InProgress": [],
+      "LastChecked": "2027-01-01",
+      "InProgress": [
+        {
+          "bill": "SB0023",
+          "title": "Expulsion and suspension. Provides that a student may be suspended or expelled only upon: (1) a determination that the student's suspension or expulsion will prevent or substantially reduce the risk\u2026",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "First reading: referred to Committee on K-12 Education",
+          "lastActionDate": "2027-01-19",
+          "implication": "Would explicitly allow a technology/software approach if passed \u2014 favorable for Doorman.",
+          "url": "https://legiscan.com/IN/bill/SB0023/2027"
+        },
+        {
+          "bill": "HB1058",
+          "title": "Prekindergarten vision screening. Requires the governing body of each school corporation to conduct vision testing for prekindergarten children. Allows for the use of electronic eye charts.",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "First reading: referred to Committee on Education",
+          "lastActionDate": "2027-01-11",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/IN/bill/HB1058/2027"
+        },
+        {
+          "bill": "HB1034",
+          "title": "Technical corrections. Addresses technical issues in the Indiana Code, including those related to spelling, tabulation, formatting, grammar, and cross-references. Resolves technical conflicts from\u2026",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "First reading: referred to Committee on Judiciary",
+          "lastActionDate": "2027-01-11",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/IN/bill/HB1034/2027"
+        }
+      ],
       "Failed": [],
       "ManuallyVerified": false,
       "VerificationNote": "",
@@ -8657,7 +8959,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-30",
+      "LastChecked": "2027-01-01",
       "InProgress": [],
       "Failed": [],
       "ManuallyVerified": false,
@@ -8681,7 +8983,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-30",
+      "LastChecked": "2027-01-01",
       "InProgress": [],
       "Failed": [],
       "ManuallyVerified": false,
@@ -8705,7 +9007,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-30",
+      "LastChecked": "2027-01-01",
       "InProgress": [],
       "Failed": [],
       "ManuallyVerified": false,
@@ -8729,7 +9031,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-30",
+      "LastChecked": "2027-01-01",
       "InProgress": [],
       "Failed": [],
       "ManuallyVerified": true,
@@ -8753,7 +9055,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-30",
+      "LastChecked": "2027-01-01",
       "InProgress": [],
       "Failed": [],
       "ManuallyVerified": false,
@@ -8777,7 +9079,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-30",
+      "LastChecked": "2027-01-01",
       "InProgress": [],
       "Failed": [],
       "ManuallyVerified": false,
@@ -8796,8 +9098,109 @@
       "ComplianceGuidance": "No",
       "Details": "No statewide legislation found in current sources.",
       "Sources": [],
-      "LastChecked": "2026-12-30",
-      "InProgress": [],
+      "LastChecked": "2027-01-01",
+      "InProgress": [
+        {
+          "bill": "S2549",
+          "title": "For legislationfor legislationfor legislationfor legislationfor legislationfor legislationfor legislation to regulate screen time and technology privacy in early and K-12 education, report the\u2026",
+          "status": "Introduced",
+          "progress": "Cleared committee",
+          "lastAction": "New draft substituted, see S2561",
+          "lastActionDate": "2025-07-31",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/MA/bill/S2549/2025"
+        },
+        {
+          "bill": "H666",
+          "title": "Relative to the use of personal electronic devices on school grounds. Education.",
+          "status": "Introduced",
+          "progress": "Hearing scheduled",
+          "lastAction": "Accompanied a new draft, see H4745",
+          "lastActionDate": "2025-11-17",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/MA/bill/H666/2025"
+        },
+        {
+          "bill": "S335",
+          "title": "For legislation to promote safe technology use and distraction-free education for youth. Education.",
+          "status": "Introduced",
+          "progress": "Hearing scheduled",
+          "lastAction": "Accompanied a new draft, see S2549",
+          "lastActionDate": "2025-07-10",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/MA/bill/S335/2025"
+        },
+        {
+          "bill": "S3315",
+          "title": "To promote student learning and mental health",
+          "status": "Enrolled",
+          "progress": "Enrolled \u2014 awaiting governor",
+          "lastAction": "Enacted and laid before the Governor",
+          "lastActionDate": "2026-12-10",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/MA/bill/S3315/2025"
+        },
+        {
+          "bill": "H574",
+          "title": "By Representative Fiola of Fall River, a petition of Carole A. Fiola and Patrick Joseph Kearney that the Department of Elementary and Secondary Education be authorized to establish a policy that\u2026",
+          "status": "Introduced",
+          "progress": "Hearing scheduled",
+          "lastAction": "Accompanied a new draft, see H4745",
+          "lastActionDate": "2025-11-17",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/MA/bill/H574/2025"
+        },
+        {
+          "bill": "H363",
+          "title": "Relative to further regulating telephone solicitation. Consumer Protection and Professional Licensure.",
+          "status": "Introduced",
+          "progress": "Hearing scheduled",
+          "lastAction": "Accompanied a study order, see H5080",
+          "lastActionDate": "2026-02-11",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/MA/bill/H363/2025"
+        },
+        {
+          "bill": "H720",
+          "title": "For legislation to prohibit cell phone or other personal electronic device usage by students during the school day. Education.",
+          "status": "Introduced",
+          "progress": "Hearing scheduled",
+          "lastAction": "Accompanied a new draft, see H4745",
+          "lastActionDate": "2025-11-17",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/MA/bill/H720/2025"
+        },
+        {
+          "bill": "S323",
+          "title": "For legislation to prohibit the use to personal electronic devices in schools. Education.",
+          "status": "Introduced",
+          "progress": "Hearing scheduled",
+          "lastAction": "Accompanied a new draft, see S2549",
+          "lastActionDate": "2025-07-10",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/MA/bill/S323/2025"
+        },
+        {
+          "bill": "H4745",
+          "title": "Promoting safe technology use and distraction-free education for youth",
+          "status": "Introduced",
+          "progress": "Cleared committee",
+          "lastAction": "Bill reported favorably by committee and referred to the committee on House Ways and Means",
+          "lastActionDate": "2025-11-17",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/MA/bill/H4745/2025"
+        },
+        {
+          "bill": "H715",
+          "title": "For legislation to prohibit the use of personal electronic devices by students during the school day. Education.",
+          "status": "Introduced",
+          "progress": "Hearing scheduled",
+          "lastAction": "Accompanied a new draft, see H4745",
+          "lastActionDate": "2025-11-17",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/MA/bill/H715/2025"
+        }
+      ],
       "Failed": [],
       "ManuallyVerified": false,
       "VerificationNote": "",
@@ -8818,14 +9221,79 @@
         {
           "name": "NCSL",
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
+        },
+        {
+          "name": "Full bill text (LegiScan)",
+          "url": "https://legiscan.com/MI"
         }
       ],
-      "LastChecked": "2026-12-30",
-      "InProgress": [],
+      "LastChecked": "2027-01-01",
+      "InProgress": [
+        {
+          "bill": "SB0234",
+          "title": "Education: students; wireless communications device policy; require the board of a school district or board of directors of a public school academy to implement. Amends 1976 PA 451 (MCL 380.1 -\u2026",
+          "status": "Engrossed",
+          "progress": "Passed one chamber",
+          "lastAction": "Referred To Committee On Education And Workforce",
+          "lastActionDate": "2025-05-06",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/MI/bill/SB0234/2025"
+        },
+        {
+          "bill": "SB0351",
+          "title": "Consumer protection: marketing and advertising; telephone solicitation act; create. Creates new act. TIE BAR WITH: SB 0352'25, SB 0353'25, SB 0354'25, SB 0355'25",
+          "status": "Engrossed",
+          "progress": "Passed one chamber",
+          "lastAction": "Referred To Committee On Regulatory Reform",
+          "lastActionDate": "2026-02-03",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/MI/bill/SB0351/2025"
+        },
+        {
+          "bill": "SB0169",
+          "title": "Appropriations: department of corrections; appropriations for fiscal year 2025-2026; provide for. Creates appropriation act.",
+          "status": "Engrossed",
+          "progress": "Passed one chamber",
+          "lastAction": "Referred To Committee On Appropriations",
+          "lastActionDate": "2025-05-14",
+          "implication": "Would explicitly allow a technology/software approach if passed \u2014 favorable for Doorman.",
+          "url": "https://legiscan.com/MI/bill/SB0169/2025"
+        },
+        {
+          "bill": "HB5913",
+          "title": "Criminal procedure: sentencing; mandatory sentencing for certain crimes regarding contraband in prisons; require. Amends secs. 1, 3, 3a & 5 of 1909 PA 17 (MCL 800.281 et seq.).",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "Bill Electronically Reproduced 04/29/2026",
+          "lastActionDate": "2026-04-30",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/MI/bill/HB5913/2025"
+        },
+        {
+          "bill": "HB5918",
+          "title": "Criminal procedure: sentencing guidelines; sentencing guidelines for certain crimes; update. Amends (See bill). TIE BAR WITH: HB 5907'26, HB 5908'26, HB 5909'26, HB 5910'26, HB 5911'26, HB 5912'26\u2026",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "Bill Electronically Reproduced 04/29/2026",
+          "lastActionDate": "2026-04-30",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/MI/bill/HB5918/2025"
+        },
+        {
+          "bill": "SB0860",
+          "title": "Appropriations: school aid omnibus; fiscal year 2026-2027 appropriations for K-12 school aid, higher education, and community colleges; provide for. Amends secs. 11, 201 & 236 of 1979 PA 94 (MCL\u2026",
+          "status": "Engrossed",
+          "progress": "Passed one chamber",
+          "lastAction": "Referred To Committee On Appropriations",
+          "lastActionDate": "2026-04-30",
+          "implication": "Would explicitly allow a technology/software approach if passed \u2014 favorable for Doorman.",
+          "url": "https://legiscan.com/MI/bill/SB0860/2025"
+        }
+      ],
       "Failed": [],
       "ManuallyVerified": true,
       "VerificationNote": "HB 4141, signed by Gov. Whitmer Feb 2026, effective the 2026-27 school year, requires districts to adopt a wireless communications device policy - method is not specified in the law itself. Source: CBS Detroit, Bridge Michigan, Michigan Public, 2026.",
-      "FullTextChecked": false,
+      "FullTextChecked": true,
       "LegiScanGapFill": false,
       "OverrideNeedsReview": false
     },
@@ -8844,7 +9312,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-30",
+      "LastChecked": "2027-01-01",
       "InProgress": [],
       "Failed": [],
       "ManuallyVerified": false,
@@ -8863,7 +9331,7 @@
       "ComplianceGuidance": "No",
       "Details": "No statewide legislation found in current sources.",
       "Sources": [],
-      "LastChecked": "2026-12-30",
+      "LastChecked": "2027-01-01",
       "InProgress": [],
       "Failed": [],
       "ManuallyVerified": false,
@@ -8887,7 +9355,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-30",
+      "LastChecked": "2027-01-01",
       "InProgress": [],
       "Failed": [],
       "ManuallyVerified": false,
@@ -8906,8 +9374,109 @@
       "ComplianceGuidance": "No",
       "Details": "No statewide legislation found in current sources.",
       "Sources": [],
-      "LastChecked": "2026-12-30",
-      "InProgress": [],
+      "LastChecked": "2027-01-01",
+      "InProgress": [
+        {
+          "bill": "SB42",
+          "title": "Prohibit distracted driving related to mobile devices (Chloe's law)",
+          "status": "Introduced",
+          "progress": "Hearing scheduled",
+          "lastAction": "(S) Hearing (S) Judiciary",
+          "lastActionDate": "2026-12-31",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/MT/bill/SB42/2027"
+        },
+        {
+          "bill": "HB141",
+          "title": "Revise taxation of certain wind generation facilities",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "(H) Referred to Committee (H) Taxation",
+          "lastActionDate": "2026-12-28",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/MT/bill/HB141/2027"
+        },
+        {
+          "bill": "HB153",
+          "title": "Revise judicial data privacy laws for the judiciary",
+          "status": "Introduced",
+          "progress": "Hearing scheduled",
+          "lastAction": "(H) Hearing (H) Judiciary",
+          "lastActionDate": "2026-12-30",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/MT/bill/HB153/2027"
+        },
+        {
+          "bill": "HJ2",
+          "title": "Revenue estimating resolution",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "(H) Referred to Committee (H) Taxation",
+          "lastActionDate": "2026-12-28",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/MT/bill/HJ2/2027"
+        },
+        {
+          "bill": "HB120",
+          "title": "Physical, rehabilitative and developmental healthcare professional consolidation act",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "(H) Referred to Committee (H) Business and Labor",
+          "lastActionDate": "2026-12-28",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/MT/bill/HB120/2027"
+        },
+        {
+          "bill": "HB101",
+          "title": "Code commissioner bill",
+          "status": "Introduced",
+          "progress": "Hearing scheduled",
+          "lastAction": "(H) Hearing (H) Legislative Administration",
+          "lastActionDate": "2026-12-28",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/MT/bill/HB101/2027"
+        },
+        {
+          "bill": "HB184",
+          "title": "Move the board of water well contractors to dept. of labor",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "(H) Referred to Committee (H) Business and Labor",
+          "lastActionDate": "2026-12-28",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/MT/bill/HB184/2027"
+        },
+        {
+          "bill": "SR5",
+          "title": "Senate rules resolution",
+          "status": "Introduced",
+          "progress": "Just introduced",
+          "lastAction": "(S) Introduced",
+          "lastActionDate": "2026-12-30",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/MT/bill/SR5/2027"
+        },
+        {
+          "bill": "SR1",
+          "title": "Senate Rules Resolution",
+          "status": "Introduced",
+          "progress": "Just introduced",
+          "lastAction": "(S) Introduced",
+          "lastActionDate": "2026-12-16",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/MT/bill/SR1/2027"
+        },
+        {
+          "bill": "SB92",
+          "title": "Establish Healing Arts Act for certain occupational licenses",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "(S) Referred to Committee (S) Business, Labor and Economic Affairs",
+          "lastActionDate": "2026-12-30",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/MT/bill/SB92/2027"
+        }
+      ],
       "Failed": [],
       "ManuallyVerified": false,
       "VerificationNote": "",
@@ -8930,7 +9499,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-30",
+      "LastChecked": "2027-01-01",
       "InProgress": [],
       "Failed": [],
       "ManuallyVerified": false,
@@ -8954,7 +9523,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-30",
+      "LastChecked": "2027-01-01",
       "InProgress": [],
       "Failed": [],
       "ManuallyVerified": false,
@@ -8965,25 +9534,50 @@
     },
     {
       "State": "New Hampshire",
-      "DoormanCompatibility": "Ambiguous",
+      "DoormanCompatibility": "Permitted",
       "LegislationStatus": "Enacted",
       "BillNumbers": "HB 2 (2025)",
       "BanType": "Soft",
-      "Funding": "Unfunded",
+      "Funding": "Funded",
       "ComplianceGuidance": "No",
       "Details": "School boards and charter school boards of trustees must adopt a policy prohibiting students\u2019 use of a personal communication device from when the first bell rings to start instructional time until the dismissal bell rings to end the academic school day, with specified exceptions.",
       "Sources": [
         {
           "name": "NCSL",
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
+        },
+        {
+          "name": "Full bill text (LegiScan)",
+          "url": "https://legiscan.com/NH"
         }
       ],
-      "LastChecked": "2026-12-30",
-      "InProgress": [],
+      "LastChecked": "2027-01-01",
+      "InProgress": [
+        {
+          "bill": "SB41",
+          "title": "Establishing a committee to study cell phone service in southwestern New Hampshire.",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "To Be Introduced 01/06/2027 and Referred to Commerce; Senate Journal 2",
+          "lastActionDate": "2026-12-10",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/NH/bill/SB41/2027"
+        },
+        {
+          "bill": "HB266",
+          "title": "Requiring schools to provide a minimum amount of time for recess per day.",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "To Be Introduced 01/06/2027 and referred to Education Policy and Administration",
+          "lastActionDate": "2026-12-30",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/NH/bill/HB266/2027"
+        }
+      ],
       "Failed": [],
       "ManuallyVerified": false,
       "VerificationNote": "",
-      "FullTextChecked": false,
+      "FullTextChecked": true,
       "LegiScanGapFill": false,
       "OverrideNeedsReview": false
     },
@@ -9002,9 +9596,111 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-30",
-      "InProgress": [],
-      "Failed": [],
+      "LastChecked": "2027-01-01",
+      "InProgress": [
+        {
+          "bill": "S1182",
+          "title": "Concerns policies governing student use of cell phones and social media platforms in public schools.",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "Introduced in the Senate, Referred to Senate Education Committee",
+          "lastActionDate": "2026-01-13",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/NJ/bill/S1182/2026"
+        },
+        {
+          "bill": "A959",
+          "title": "Conforms Megan's law to requirements of federal Sex Offender Registration and Notification Act.",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "Introduced, Referred to Assembly Public Safety and Preparedness Committee",
+          "lastActionDate": "2026-01-13",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/NJ/bill/A959/2026"
+        },
+        {
+          "bill": "S100",
+          "title": "Establishes \"Distracted Driver Enforcement and Education Fund.\"",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "Introduced in the Senate, Referred to Senate Law and Public Safety Committee",
+          "lastActionDate": "2026-01-13",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/NJ/bill/S100/2026"
+        },
+        {
+          "bill": "S53",
+          "title": "Extends to 90 days statute of limitations for unlawful use of cell phone while driving; increases penalties for texting while driving.",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "Introduced in the Senate, Referred to Senate Law and Public Safety Committee",
+          "lastActionDate": "2026-01-13",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/NJ/bill/S53/2026"
+        },
+        {
+          "bill": "S997",
+          "title": "Allows law enforcement officers to receive one-time emergency alerts on personal wireless communication devices.",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "Introduced in the Senate, Referred to Senate Law and Public Safety Committee",
+          "lastActionDate": "2026-01-13",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/NJ/bill/S997/2026"
+        },
+        {
+          "bill": "S2822",
+          "title": "Requires Commissioner of Education to develop emergency notification system to alert students and staff of active shooter on school grounds.",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "Introduced in the Senate, Referred to Senate Education Committee",
+          "lastActionDate": "2026-01-13",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/NJ/bill/S2822/2026"
+        },
+        {
+          "bill": "A4268",
+          "title": "Requires Commissioner of Education to develop emergency notification system to alert students and staff of active shooter on school grounds.",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "Introduced, Referred to Assembly Education Committee",
+          "lastActionDate": "2026-02-19",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/NJ/bill/A4268/2026"
+        },
+        {
+          "bill": "A5460",
+          "title": "\"Practice What We Preach Act\"; prohibits use of internet-enabled devices by legislators during voting sessions and committee meetings; requires installation of secure device lockers in certain\u2026",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "Introduced, Referred to Assembly State and Local Government Committee",
+          "lastActionDate": "2026-09-14",
+          "implication": "Would require physical device storage if passed \u2014 incompatible with a software-only approach.",
+          "url": "https://legiscan.com/NJ/bill/A5460/2026"
+        },
+        {
+          "bill": "A1221",
+          "title": "Requires Chief Administrator of MVC to conduct wanted person check of all applicants for licenses, permits, and identification cards.",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "Introduced, Referred to Assembly Transportation and Independent Authorities Committee",
+          "lastActionDate": "2026-01-13",
+          "implication": "Would explicitly allow a technology/software approach if passed \u2014 favorable for Doorman.",
+          "url": "https://legiscan.com/NJ/bill/A1221/2026"
+        }
+      ],
+      "Failed": [
+        {
+          "bill": "A3517",
+          "title": "Concerns Statewide Longitudinal Data System for Education and Workforce Development.",
+          "status": "Failed",
+          "progress": "Failed",
+          "lastAction": "Withdrawn Because Approved P.L.2025, c388.",
+          "lastActionDate": "2026-01-13",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/NJ/bill/A3517/2026"
+        }
+      ],
       "ManuallyVerified": false,
       "VerificationNote": "",
       "FullTextChecked": false,
@@ -9026,7 +9722,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-30",
+      "LastChecked": "2027-01-01",
       "InProgress": [],
       "Failed": [],
       "ManuallyVerified": false,
@@ -9050,8 +9746,39 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-30",
-      "InProgress": [],
+      "LastChecked": "2027-01-01",
+      "InProgress": [
+        {
+          "bill": "S00229",
+          "title": "Establishes a school ventilation and energy efficiency assessment, repair and verification program to require each school to: obtain an HVAC Assessment Report performed by qualified testing personnel\u2026",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "REFERRED TO EDUCATION",
+          "lastActionDate": "2027-01-06",
+          "implication": "Would leave the method up to districts if passed \u2014 neutral, still sellable.",
+          "url": "https://legiscan.com/NY/bill/S00229/2027"
+        },
+        {
+          "bill": "A00028",
+          "title": "Prohibits the use of electronic shelving labels, digital shelf display technology, and surveillance pricing in food retail establishments and drug retail establishments; provides injunctive relief\u2026",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "referred to consumer affairs and protection",
+          "lastActionDate": "2027-01-06",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/NY/bill/A00028/2027"
+        },
+        {
+          "bill": "S00037",
+          "title": "Increases the amount for awards made to crime victims; specifies certain items of personal property which are necessary and essential to the welfare of a claimant.",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "REFERRED TO CRIME VICTIMS, CRIME AND CORRECTION",
+          "lastActionDate": "2027-01-06",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/NY/bill/S00037/2027"
+        }
+      ],
       "Failed": [],
       "ManuallyVerified": true,
       "VerificationNote": "New York's statewide policy (announced May 2025, effective 2025-26 school year) requires phones to be stored away/off for the entire school day - schools are implementing this with physical pouches or lockers. Confirmed incompatible with a software-only approach. The NCSL/Ballotpedia summary text alone doesn't spell this out, which is why this state needed a manual override rather than relying on the keyword heuristic.",
@@ -9074,7 +9801,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-30",
+      "LastChecked": "2027-01-01",
       "InProgress": [],
       "Failed": [],
       "ManuallyVerified": true,
@@ -9098,7 +9825,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-30",
+      "LastChecked": "2027-01-01",
       "InProgress": [],
       "Failed": [],
       "ManuallyVerified": false,
@@ -9122,8 +9849,79 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-30",
-      "InProgress": [],
+      "LastChecked": "2027-01-01",
+      "InProgress": [
+        {
+          "bill": "HB775",
+          "title": "To amend sections 9.46, 9.79, 9.821, 101.15, 101.34, 101.78, 101.98, 102.05, 103.0511, 105.41, 107.56, 109.08, 109.36, 109.361, 109.541, 109.57, 109.68, 111.15, 111.18, 111.47, 113.21, 113.51\u2026",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "Referred to committee: General Government",
+          "lastActionDate": "2026-03-25",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/OH/bill/HB775/2025"
+        },
+        {
+          "bill": "HB203",
+          "title": "To amend sections 2903.06, 2903.08, 4511.01, 4511.132, 4511.20, 4511.202, 4511.204, 4511.205, 4511.21, 4511.25, 4511.251, 4511.26, 4511.27, 4511.28, 4511.29, 4511.30, 4511.31, 4511.32, 4511.33\u2026",
+          "status": "Enrolled",
+          "progress": "Enrolled \u2014 awaiting governor",
+          "lastAction": "Sent To The Governor",
+          "lastActionDate": "2026-12-21",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/OH/bill/HB203/2025"
+        },
+        {
+          "bill": "HB82",
+          "title": "To amend sections 4508.02, 4511.20, 4511.21, 4511.98, and 5501.27 of the Revised Code regarding traffic offenses in construction zones and to name this act the Trenton Gallaway Work Zone Safety Act.",
+          "status": "Engrossed",
+          "progress": "Passed one chamber",
+          "lastAction": "Referred to committee: Judiciary",
+          "lastActionDate": "2026-11-18",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/OH/bill/HB82/2025"
+        },
+        {
+          "bill": "HB463",
+          "title": "To amend sections 4507.05, 4507.071, and 4507.21 of the Revised Code to make changes to the law governing temporary instruction permits and limited term licenses.",
+          "status": "Enrolled",
+          "progress": "Enrolled \u2014 awaiting governor",
+          "lastAction": "Sent To The Governor",
+          "lastActionDate": "2026-12-21",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/OH/bill/HB463/2025"
+        },
+        {
+          "bill": "SB86",
+          "title": "To amend sections 131.02, 715.013, 928.01, 928.03, 4506.01, 5502.01, 5502.13, 5502.14, 5703.052, 5703.053, 5703.19, 5703.263, 5703.50, 5703.70, and 5703.77 and to enact sections 3779.01, 3779.02\u2026",
+          "status": "Engrossed",
+          "progress": "Passed one chamber",
+          "lastAction": "Referred to committee: General Government",
+          "lastActionDate": "2025-05-07",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/OH/bill/SB86/2025"
+        },
+        {
+          "bill": "HB258",
+          "title": "To amend sections 3375.32, 3375.33, 3375.34, 3375.35, 3375.351, 3375.392, 3375.40, 3375.401, 3375.404, 3375.405, 3375.41, 3375.42, 4501.01, 4503.10, 4505.06, 4505.08, 4505.11, 4505.111, 4513.02\u2026",
+          "status": "Enrolled",
+          "progress": "Enrolled \u2014 awaiting governor",
+          "lastAction": "Sent To The Governor",
+          "lastActionDate": "2026-12-21",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/OH/bill/HB258/2025"
+        },
+        {
+          "bill": "HB120",
+          "title": "To amend sections 5739.01, 5739.02, 5739.03, and 5739.17 of the Revised Code to exempt from sales and use tax sales of firearm safety devices.",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "Referred to committee: Ways and Means",
+          "lastActionDate": "2025-02-26",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/OH/bill/HB120/2025"
+        }
+      ],
       "Failed": [],
       "ManuallyVerified": true,
       "VerificationNote": "Ohio law required every district to adopt a policy prohibiting phone use for the entire school day by Jan 1, 2026, but storage method is left to districts - most use lockers or backpacks, some use pouches, and at least one district (Garfield Heights) is moving away from Yondr toward cheaper alternatives. Not a statewide physical-storage mandate. Source: Ohio Dept. of Education (education.ohio.gov), Ohio Capital Journal, 2026.",
@@ -9146,8 +9944,99 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-30",
-      "InProgress": [],
+      "LastChecked": "2027-01-01",
+      "InProgress": [
+        {
+          "bill": "SB257",
+          "title": "Sales tax; providing exemption on the sale of diapers; effective date.",
+          "status": "Introduced",
+          "progress": "Just introduced",
+          "lastAction": "Authored by Senator Thompson",
+          "lastActionDate": "2027-02-01",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/OK/bill/SB257/2027"
+        },
+        {
+          "bill": "SB131",
+          "title": "Sales tax exemption; modifying certain eligibility requirements for computer service and data processing equipment; effective date; emergency.",
+          "status": "Introduced",
+          "progress": "Just introduced",
+          "lastAction": "Authored by Senator Rader",
+          "lastActionDate": "2027-02-01",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/OK/bill/SB131/2027"
+        },
+        {
+          "bill": "SB250",
+          "title": "Sales tax; providing exemption for entity that sells certain local food products; effective date.",
+          "status": "Introduced",
+          "progress": "Just introduced",
+          "lastAction": "Authored by Senator Green",
+          "lastActionDate": "2027-02-01",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/OK/bill/SB250/2027"
+        },
+        {
+          "bill": "SB134",
+          "title": "Sales tax; providing exemption on sales of nursing supplies; effective date.",
+          "status": "Introduced",
+          "progress": "Just introduced",
+          "lastAction": "Authored by Senator Thompson",
+          "lastActionDate": "2027-02-01",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/OK/bill/SB134/2027"
+        },
+        {
+          "bill": "SB129",
+          "title": "Sales tax; requiring sunset for certain exemptions; effective date.",
+          "status": "Introduced",
+          "progress": "Just introduced",
+          "lastAction": "Authored by Senator Rader",
+          "lastActionDate": "2027-02-01",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/OK/bill/SB129/2027"
+        },
+        {
+          "bill": "SB283",
+          "title": "Taxation; creating the Income and Sales Tax Exemptions for Precious Metals Act; providing exemption and deduction; effective date.",
+          "status": "Introduced",
+          "progress": "Just introduced",
+          "lastAction": "Authored by Senator Bergstrom",
+          "lastActionDate": "2027-02-01",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/OK/bill/SB283/2027"
+        },
+        {
+          "bill": "HB1010",
+          "title": "Schools; Eli's Act; School Safety and Bullying Prevention Act; definitions; bullying investigation reports; policy notices; time requirements; training requirements; bullying prevention efforts\u2026",
+          "status": "Introduced",
+          "progress": "Just introduced",
+          "lastAction": "Authored by Representative Rosecrants",
+          "lastActionDate": "2027-02-01",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/OK/bill/HB1010/2027"
+        },
+        {
+          "bill": "SB247",
+          "title": "Sales tax; clarifying certain dues for certain wine club membership is considered off-premises sale; effective date.",
+          "status": "Introduced",
+          "progress": "Just introduced",
+          "lastAction": "Authored by Senator Rader",
+          "lastActionDate": "2027-02-01",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/OK/bill/SB247/2027"
+        },
+        {
+          "bill": "SB105",
+          "title": "Driver licenses; expanding eligibility for driver license under certain circumstances; effective date.",
+          "status": "Introduced",
+          "progress": "Just introduced",
+          "lastAction": "Authored by Senator Brooks",
+          "lastActionDate": "2027-02-01",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/OK/bill/SB105/2027"
+        }
+      ],
       "Failed": [],
       "ManuallyVerified": false,
       "VerificationNote": "",
@@ -9165,7 +10054,7 @@
       "ComplianceGuidance": "No",
       "Details": "No statewide legislation found in current sources.",
       "Sources": [],
-      "LastChecked": "2026-12-30",
+      "LastChecked": "2027-01-01",
       "InProgress": [],
       "Failed": [],
       "ManuallyVerified": false,
@@ -9189,8 +10078,99 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-30",
-      "InProgress": [],
+      "LastChecked": "2027-01-01",
+      "InProgress": [
+        {
+          "bill": "HB830",
+          "title": "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in student supports, further providing for policy relating to bullying.",
+          "status": "Engrossed",
+          "progress": "Passed one chamber",
+          "lastAction": "Referred to Education",
+          "lastActionDate": "2026-05-01",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/PA/bill/HB830/2025"
+        },
+        {
+          "bill": "HB1814",
+          "title": "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in student supports, providing for bell-to-bell mobile device policy.",
+          "status": "Engrossed",
+          "progress": "Passed one chamber",
+          "lastAction": "Referred to Education",
+          "lastActionDate": "2026-06-05",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/PA/bill/HB1814/2025"
+        },
+        {
+          "bill": "SB962",
+          "title": "An Act amending Titles 53 (Municipalities Generally) and 72 (Taxation and Fiscal Affairs) of the Pennsylvania Consolidated Statutes, eliminating school district property taxes; imposing county and\u2026",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "Referred to Finance",
+          "lastActionDate": "2025-07-31",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/PA/bill/SB962/2025"
+        },
+        {
+          "bill": "HB1649",
+          "title": "An Act amending Titles 53 (Municipalities Generally) and 72 (Taxation and Fiscal Affairs) of the Pennsylvania Consolidated Statutes, eliminating school district property taxes; imposing county and\u2026",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "Referred to Finance",
+          "lastActionDate": "2025-06-24",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/PA/bill/HB1649/2025"
+        },
+        {
+          "bill": "HB634",
+          "title": "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in school safety and security, further providing for school safety and security coordinator.",
+          "status": "Engrossed",
+          "progress": "Passed one chamber",
+          "lastAction": "Referred to Education",
+          "lastActionDate": "2026-10-13",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/PA/bill/HB634/2025"
+        },
+        {
+          "bill": "HB1982",
+          "title": "An Act amending Title 35 (Health and Safety) of the Pennsylvania Consolidated Statutes, in 911 emergency communication services, further providing for uniform 911 surcharge and providing for\u2026",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "Referred to Veterans Affairs & Emergency Preparedness",
+          "lastActionDate": "2025-10-23",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/PA/bill/HB1982/2025"
+        },
+        {
+          "bill": "HB1188",
+          "title": "An Act amending Title 71 (State Government) of the Pennsylvania Consolidated Statutes, providing for protection of State-owned electronic devices and networks from applications controlled by foreign\u2026",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "Referred to Communications & Technology",
+          "lastActionDate": "2025-04-10",
+          "implication": "Would explicitly allow a technology/software approach if passed \u2014 favorable for Doorman.",
+          "url": "https://legiscan.com/PA/bill/HB1188/2025"
+        },
+        {
+          "bill": "HB2512",
+          "title": "An Act amending Title 66 (Public Utilities) of the Pennsylvania Consolidated Statutes, in transportation network service, further providing for rates and forms of compensation.",
+          "status": "Engrossed",
+          "progress": "Passed one chamber",
+          "lastAction": "Referred to Consumer Protection & Professional Licensure",
+          "lastActionDate": "2026-07-09",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/PA/bill/HB2512/2025"
+        },
+        {
+          "bill": "HB20",
+          "title": "An Act amending Title 35 (Health and Safety) of the Pennsylvania Consolidated Statutes, providing for adult use of cannabis; regulating the personal use and possession of cannabis; establishing the\u2026",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "Referred to Health",
+          "lastActionDate": "2025-07-14",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/PA/bill/HB20/2025"
+        }
+      ],
       "Failed": [],
       "ManuallyVerified": false,
       "VerificationNote": "",
@@ -9213,7 +10193,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-30",
+      "LastChecked": "2027-01-01",
       "InProgress": [],
       "Failed": [],
       "ManuallyVerified": false,
@@ -9237,7 +10217,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-30",
+      "LastChecked": "2027-01-01",
       "InProgress": [],
       "Failed": [],
       "ManuallyVerified": false,
@@ -9256,7 +10236,7 @@
       "ComplianceGuidance": "No",
       "Details": "No statewide legislation found in current sources.",
       "Sources": [],
-      "LastChecked": "2026-12-30",
+      "LastChecked": "2027-01-01",
       "InProgress": [],
       "Failed": [
         {
@@ -9290,8 +10270,19 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-30",
-      "InProgress": [],
+      "LastChecked": "2027-01-01",
+      "InProgress": [
+        {
+          "bill": "SB0007",
+          "title": "As introduced, enacts the \"Tennessee Certificate of Title for Vessels Act;\" beginning July 1, 2028, requires each owner of a vessel to apply for a certificate of title for the vessel to the wildlife\u2026",
+          "status": "Introduced",
+          "progress": "Introduced",
+          "lastAction": "Filed for introduction",
+          "lastActionDate": "2026-11-16",
+          "implication": "Would explicitly allow a technology/software approach if passed \u2014 favorable for Doorman.",
+          "url": "https://legiscan.com/TN/bill/SB0007/2027"
+        }
+      ],
       "Failed": [],
       "ManuallyVerified": false,
       "VerificationNote": "",
@@ -9312,14 +10303,119 @@
         {
           "name": "NCSL",
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
+        },
+        {
+          "name": "Full bill text (LegiScan)",
+          "url": "https://legiscan.com/TX"
         }
       ],
-      "LastChecked": "2026-12-30",
-      "InProgress": [],
+      "LastChecked": "2027-01-01",
+      "InProgress": [
+        {
+          "bill": "SB176",
+          "title": "Relating to a law enforcement search of cellular telephones and other wireless communication devices, to the preservation or extraction of data from those devices, and to the admissibility of that\u2026",
+          "status": "Introduced",
+          "progress": "Introduced",
+          "lastAction": "Filed",
+          "lastActionDate": "2026-11-09",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/TX/bill/SB176/2027"
+        },
+        {
+          "bill": "HB1396",
+          "title": "Relating to the establishment of a program for the issuance of digital identification.",
+          "status": "Introduced",
+          "progress": "Introduced",
+          "lastAction": "Filed",
+          "lastActionDate": "2026-12-07",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/TX/bill/HB1396/2027"
+        },
+        {
+          "bill": "SB98",
+          "title": "Relating to public education and the public school finance system.",
+          "status": "Introduced",
+          "progress": "Introduced",
+          "lastAction": "Filed",
+          "lastActionDate": "2026-11-09",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/TX/bill/SB98/2027"
+        },
+        {
+          "bill": "HB355",
+          "title": "Relating to the establishment of a program for the issuance of digital identification; authorizing a fee.",
+          "status": "Introduced",
+          "progress": "Introduced",
+          "lastAction": "Filed",
+          "lastActionDate": "2026-11-09",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/TX/bill/HB355/2027"
+        },
+        {
+          "bill": "HB761",
+          "title": "Relating to the permissible uses of the school safety allotment under the Foundation School Program.",
+          "status": "Introduced",
+          "progress": "Introduced",
+          "lastAction": "Filed",
+          "lastActionDate": "2026-11-09",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/TX/bill/HB761/2027"
+        },
+        {
+          "bill": "HB963",
+          "title": "Relating to the permissible uses of the school safety allotment under the Foundation School Program.",
+          "status": "Introduced",
+          "progress": "Introduced",
+          "lastAction": "Filed",
+          "lastActionDate": "2026-11-09",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/TX/bill/HB963/2027"
+        },
+        {
+          "bill": "HB455",
+          "title": "Relating to the permissible uses of the school safety allotment under the Foundation School Program.",
+          "status": "Introduced",
+          "progress": "Introduced",
+          "lastAction": "Filed",
+          "lastActionDate": "2026-11-09",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/TX/bill/HB455/2027"
+        },
+        {
+          "bill": "SB94",
+          "title": "Relating to the permissible uses of the school safety allotment under the Foundation School Program.",
+          "status": "Introduced",
+          "progress": "Introduced",
+          "lastAction": "Filed",
+          "lastActionDate": "2026-11-09",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/TX/bill/SB94/2027"
+        },
+        {
+          "bill": "HB1607",
+          "title": "Relating to the regulation of bleeding control stations in public schools.",
+          "status": "Introduced",
+          "progress": "Introduced",
+          "lastAction": "Filed",
+          "lastActionDate": "2026-12-22",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/TX/bill/HB1607/2027"
+        },
+        {
+          "bill": "SB436",
+          "title": "Relating to the diagnosis, maintenance, and repair of certain motor vehicles; providing a civil penalty.",
+          "status": "Introduced",
+          "progress": "Introduced",
+          "lastAction": "Filed",
+          "lastActionDate": "2026-11-19",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/TX/bill/SB436/2027"
+        }
+      ],
       "Failed": [],
       "ManuallyVerified": true,
       "VerificationNote": "HB 1481 (effective 2025-26 school year) requires every district to adopt a policy prohibiting personal device use, but leaves the storage method to each district - Dallas ISD chose magnetic pouches, Ector County ISD provides no storage at all (students responsible for keeping devices out of sight), and some elementary campuses use teacher collection. Not a statewide physical-storage mandate. Source: Click2Houston, Fox 4 Dallas-Fort Worth, Texas Tribune coverage of district rollout, 2025.",
-      "FullTextChecked": false,
+      "FullTextChecked": true,
       "LegiScanGapFill": false,
       "OverrideNeedsReview": true
     },
@@ -9338,7 +10434,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-30",
+      "LastChecked": "2027-01-01",
       "InProgress": [],
       "Failed": [],
       "ManuallyVerified": false,
@@ -9362,7 +10458,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-30",
+      "LastChecked": "2027-01-01",
       "InProgress": [],
       "Failed": [],
       "ManuallyVerified": false,
@@ -9386,8 +10482,109 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-30",
-      "InProgress": [],
+      "LastChecked": "2027-01-01",
+      "InProgress": [
+        {
+          "bill": "HB1600",
+          "title": "Budget Bill. Amends items of and adds items to Chapter 1 of the Acts of Assembly of 2026, Special Session I.",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "Referred to Committee on Appropriations",
+          "lastActionDate": "2026-12-17",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/VA/bill/HB1600/2027"
+        },
+        {
+          "bill": "SB900",
+          "title": "Budget Bill. Amends items of and adds items to Chapter 1 of the Acts of Assembly of 2026, Special Session I.",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "Referred to Committee on Finance and Appropriations",
+          "lastActionDate": "2026-12-17",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/VA/bill/SB900/2027"
+        },
+        {
+          "bill": "SB265",
+          "title": "Autumn's Law; elementary and secondary schools; institutions of higher education; aggravated bullying and cyberbullying unlawful; policies and procedures; penalty. Makes it a Class 1 misdemeanor to\u2026",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "Left in Courts of Justice",
+          "lastActionDate": "2026-11-17",
+          "implication": "Would explicitly allow a technology/software approach if passed \u2014 favorable for Doorman.",
+          "url": "https://legiscan.com/VA/bill/SB265/2027"
+        },
+        {
+          "bill": "HB271",
+          "title": "Virginia Gaming Commission established; penalties. Establishes the Virginia Gaming Commission as an independent agency of the Commonwealth, exclusive of the legislative, executive, or judicial\u2026",
+          "status": "Engrossed",
+          "progress": "Passed one chamber",
+          "lastAction": "Left in General Laws and Technology",
+          "lastActionDate": "2026-11-17",
+          "implication": "Would explicitly allow a technology/software approach if passed \u2014 favorable for Doorman.",
+          "url": "https://legiscan.com/VA/bill/HB271/2027"
+        },
+        {
+          "bill": "HB368",
+          "title": "Definitions; American Indians; Virginia recognized tribes; federally recognized tribes; sovereignty. Provides that the Commonwealth acknowledges the inherent sovereignty of federally recognized\u2026",
+          "status": "Engrossed",
+          "progress": "Passed one chamber",
+          "lastAction": "Left in Finance and Appropriations",
+          "lastActionDate": "2026-11-17",
+          "implication": "Would leave the method up to districts if passed \u2014 neutral, still sellable.",
+          "url": "https://legiscan.com/VA/bill/HB368/2027"
+        },
+        {
+          "bill": "SB356",
+          "title": "Definitions; American Indians; Virginia recognized tribes; federally recognized tribes; sovereignty. Provides that the Commonwealth acknowledges the inherent sovereignty of federally recognized\u2026",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "Left in Finance and Appropriations",
+          "lastActionDate": "2026-11-17",
+          "implication": "Would leave the method up to districts if passed \u2014 neutral, still sellable.",
+          "url": "https://legiscan.com/VA/bill/SB356/2027"
+        },
+        {
+          "bill": "SB901",
+          "title": "Vehicle collisions; terminology. Replaces the term \"accident\" with \"crash\" when referring to motor vehicle collisions. The bill directs the Virginia Code Commission to conduct a comprehensive review\u2026",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "Referred to Committee on Transportation",
+          "lastActionDate": "2026-12-31",
+          "implication": "Would require a restriction policy if passed; specific method not yet defined.",
+          "url": "https://legiscan.com/VA/bill/SB901/2027"
+        },
+        {
+          "bill": "HB548",
+          "title": "Uniform Health Care Decisions Act; civil penalty. Repeals most provisions of the Health Care Decisions Act and enacts the Uniform Health Care Decisions Act. The bill creates a process for the\u2026",
+          "status": "Engrossed",
+          "progress": "Passed one chamber",
+          "lastAction": "Left in Finance and Appropriations",
+          "lastActionDate": "2026-11-17",
+          "implication": "Would explicitly allow a technology/software approach if passed \u2014 favorable for Doorman.",
+          "url": "https://legiscan.com/VA/bill/HB548/2027"
+        },
+        {
+          "bill": "SB376",
+          "title": "Motor vehicle collisions; preservation and collection of certain mobile telephone data; collision reports. Allows an attorney who has certified that he represents a party involved in a motor vehicle\u2026",
+          "status": "Engrossed",
+          "progress": "Passed one chamber",
+          "lastAction": "Left in Committee Courts of Justice",
+          "lastActionDate": "2026-11-17",
+          "implication": "Would require physical device storage if passed \u2014 incompatible with a software-only approach.",
+          "url": "https://legiscan.com/VA/bill/SB376/2027"
+        },
+        {
+          "bill": "SB615",
+          "title": "Consumer Data Protection Act; online device pricing; prohibition. Provides that no controller or processor shall, in connection with a consumer transaction, generate, in whole or in part, a price\u2026",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "Left in General Laws and Technology",
+          "lastActionDate": "2026-11-17",
+          "implication": "Would explicitly allow a technology/software approach if passed \u2014 favorable for Doorman.",
+          "url": "https://legiscan.com/VA/bill/SB615/2027"
+        }
+      ],
       "Failed": [],
       "ManuallyVerified": true,
       "VerificationNote": "HB1961/SB738 (2025) and SB108 (effective July 1, 2026) codify a bell-to-bell policy requiring phones \"off and stored away\" for the full school day. This is less clearly method-open than most other 2025-26 bell-to-bell states - \"stored away\" leans toward physical removal from the student's access, and at least some districts (e.g. parts of Arlington Public Schools) are implementing it with pouches. Other districts appear to be using simple backpack storage rather than a locked container, so a network-level approach may or may not satisfy a given district's literal reading - worth validating directly with a target district before investing heavily here. Classified Ambiguous rather than Restricted since nothing found specifies a locked/physical container as a requirement. Source: FFXnow, K-12 Dive, Fairfax County Public Schools, Arlington Public Schools, 2025-2026.",
@@ -9410,7 +10607,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-30",
+      "LastChecked": "2027-01-01",
       "InProgress": [],
       "Failed": [],
       "ManuallyVerified": false,
@@ -9434,7 +10631,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-30",
+      "LastChecked": "2027-01-01",
       "InProgress": [],
       "Failed": [],
       "ManuallyVerified": false,
@@ -9458,7 +10655,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-30",
+      "LastChecked": "2027-01-01",
       "InProgress": [],
       "Failed": [],
       "ManuallyVerified": false,
@@ -9482,7 +10679,7 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-30",
+      "LastChecked": "2027-01-01",
       "InProgress": [],
       "Failed": [],
       "ManuallyVerified": false,
@@ -9506,8 +10703,19 @@
           "url": "https://www.ncsl.org/education/enacted-state-legislation-cellphone-use-in-schools"
         }
       ],
-      "LastChecked": "2026-12-30",
-      "InProgress": [],
+      "LastChecked": "2027-01-01",
+      "InProgress": [
+        {
+          "bill": "PR26-0748",
+          "title": "Testing Integrity and Security Rulemaking Approval Resolution of 2026",
+          "status": "Introduced",
+          "progress": "In committee",
+          "lastAction": "Referred to Committee on Committee of the Whole",
+          "lastActionDate": "2026-06-30",
+          "implication": "Would explicitly allow a technology/software approach if passed \u2014 favorable for Doorman.",
+          "url": "https://legiscan.com/DC/bill/PR26-0748/2025"
+        }
+      ],
       "Failed": [],
       "ManuallyVerified": false,
       "VerificationNote": "",
@@ -9518,52 +10726,87 @@
   ],
   "targetStates": [
     {
-      "State": "Florida",
-      "WeightedScore": 3.6,
+      "State": "New Hampshire",
+      "WeightedScore": 4.0,
+      "Feasibility": {
+        "score": 5,
+        "auto": true
+      },
+      "Timing": {
+        "score": 5,
+        "auto": true,
+        "detectedYear": 2027,
+        "confidence": "detected"
+      },
+      "GoToMarket": {
+        "score": 2,
+        "auto": true,
+        "avgHighSchoolSize": 541,
+        "highSchoolCount": 98
+      },
+      "LegislativeDirection": {
+        "score": 5,
+        "auto": true,
+        "label": "pending bill leans open (software-friendly language or local discretion)",
+        "pendingBill": "SB41"
+      },
+      "TAM": {
+        "score": 1,
+        "auto": true,
+        "enrollment": 166594
+      },
+      "DoormanCompatibility": "Permitted",
+      "BanType": "Soft",
+      "BillNumbers": "HB 2 (2025)",
+      "Rank": 1
+    },
+    {
+      "State": "Texas",
+      "WeightedScore": 4.0,
       "Feasibility": {
         "score": 4,
         "auto": true
       },
       "Timing": {
-        "score": 3,
+        "score": 5,
         "auto": true,
-        "detectedYear": null,
-        "confidence": "no signal found - neutral default"
+        "detectedYear": 2027,
+        "confidence": "detected"
       },
       "GoToMarket": {
-        "score": 4,
+        "score": 3,
         "auto": true,
-        "avgHighSchoolSize": 1495,
-        "highSchoolCount": 573
+        "avgHighSchoolSize": 1130,
+        "highSchoolCount": 1400
       },
       "LegislativeDirection": {
         "score": 3,
         "auto": true,
-        "label": "no pending activity",
-        "pendingBill": null
+        "label": "pending bill(s) found, but no text available yet to read direction",
+        "pendingBill": "SB176"
       },
       "TAM": {
-        "score": 4,
+        "score": 5,
         "auto": true,
-        "enrollment": 2872335
+        "enrollment": 5532518
       },
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Local discretion",
-      "BillNumbers": "SB 184 (2004) HB 379 (2023) HB 1105 (2025)",
-      "Rank": 1
+      "BillNumbers": "SB 1 (1995) HB 1481 (2025)",
+      "Rank": 2
     },
     {
       "State": "California",
-      "WeightedScore": 3.5,
+      "WeightedScore": 3.75,
       "Feasibility": {
         "score": 4,
         "auto": true
       },
       "Timing": {
-        "score": 3,
+        "score": 4,
         "auto": true,
-        "detectedYear": null,
-        "confidence": "no signal found - neutral default"
+        "detectedYear": 2028,
+        "confidence": "detected"
       },
       "GoToMarket": {
         "score": 3,
@@ -9585,41 +10828,6 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Local discretion",
       "BillNumbers": "AB 272 (2019) AB 3216 (2024) AB 962 (2025)",
-      "Rank": 2
-    },
-    {
-      "State": "Texas",
-      "WeightedScore": 3.5,
-      "Feasibility": {
-        "score": 4,
-        "auto": true
-      },
-      "Timing": {
-        "score": 3,
-        "auto": true,
-        "detectedYear": null,
-        "confidence": "no signal found - neutral default"
-      },
-      "GoToMarket": {
-        "score": 3,
-        "auto": true,
-        "avgHighSchoolSize": 1130,
-        "highSchoolCount": 1400
-      },
-      "LegislativeDirection": {
-        "score": 3,
-        "auto": true,
-        "label": "no pending activity",
-        "pendingBill": null
-      },
-      "TAM": {
-        "score": 5,
-        "auto": true,
-        "enrollment": 5532518
-      },
-      "DoormanCompatibility": "Ambiguous",
-      "BanType": "Local discretion",
-      "BillNumbers": "SB 1 (1995) HB 1481 (2025)",
       "Rank": 3
     },
     {
@@ -9679,8 +10887,8 @@
       "LegislativeDirection": {
         "score": 3,
         "auto": true,
-        "label": "no pending activity",
-        "pendingBill": null
+        "label": "pending bill(s) found, but no text available yet to read direction",
+        "pendingBill": "HB830"
       },
       "TAM": {
         "score": 3,
@@ -9728,6 +10936,41 @@
       "Rank": 6
     },
     {
+      "State": "Florida",
+      "WeightedScore": 3.35,
+      "Feasibility": {
+        "score": 4,
+        "auto": true
+      },
+      "Timing": {
+        "score": 2,
+        "auto": true,
+        "detectedYear": 2010,
+        "confidence": "detected"
+      },
+      "GoToMarket": {
+        "score": 4,
+        "auto": true,
+        "avgHighSchoolSize": 1495,
+        "highSchoolCount": 573
+      },
+      "LegislativeDirection": {
+        "score": 3,
+        "auto": true,
+        "label": "pending bill(s) found, but no text available yet to read direction",
+        "pendingBill": "H0017"
+      },
+      "TAM": {
+        "score": 4,
+        "auto": true,
+        "enrollment": 2872335
+      },
+      "DoormanCompatibility": "Ambiguous",
+      "BanType": "Local discretion",
+      "BillNumbers": "SB 184 (2004) HB 379 (2023) HB 1105 (2025)",
+      "Rank": 7
+    },
+    {
       "State": "Connecticut",
       "WeightedScore": 3.3,
       "Feasibility": {
@@ -9760,7 +11003,7 @@
       "DoormanCompatibility": "No Law",
       "BanType": "None",
       "BillNumbers": "\u2014",
-      "Rank": 7
+      "Rank": 8
     },
     {
       "State": "Iowa",
@@ -9795,7 +11038,7 @@
       "DoormanCompatibility": "No Law",
       "BanType": "Local discretion",
       "BillNumbers": "HB 782 (2025)",
-      "Rank": 8
+      "Rank": 9
     },
     {
       "State": "Oregon",
@@ -9830,7 +11073,7 @@
       "DoormanCompatibility": "No Law",
       "BanType": "None",
       "BillNumbers": "\u2014",
-      "Rank": 9
+      "Rank": 10
     },
     {
       "State": "Mississippi",
@@ -9865,7 +11108,7 @@
       "DoormanCompatibility": "No Law",
       "BanType": "None",
       "BillNumbers": "\u2014",
-      "Rank": 10
+      "Rank": 11
     },
     {
       "State": "Vermont",
@@ -9900,41 +11143,6 @@
       "DoormanCompatibility": "Permitted",
       "BanType": "Soft",
       "BillNumbers": "HB 480 (2025)",
-      "Rank": 11
-    },
-    {
-      "State": "Illinois",
-      "WeightedScore": 3.1,
-      "Feasibility": {
-        "score": 4,
-        "auto": true
-      },
-      "Timing": {
-        "score": 3,
-        "auto": true,
-        "detectedYear": null,
-        "confidence": "no signal found - neutral default"
-      },
-      "GoToMarket": {
-        "score": 2,
-        "auto": true,
-        "avgHighSchoolSize": 853,
-        "highSchoolCount": 705
-      },
-      "LegislativeDirection": {
-        "score": 3,
-        "auto": true,
-        "label": "no pending activity",
-        "pendingBill": null
-      },
-      "TAM": {
-        "score": 3,
-        "auto": true,
-        "enrollment": 1846264
-      },
-      "DoormanCompatibility": "Ambiguous",
-      "BanType": "Local discretion",
-      "BillNumbers": "SB 2427 (2026)",
       "Rank": 12
     },
     {
@@ -9973,41 +11181,6 @@
       "Rank": 13
     },
     {
-      "State": "Michigan",
-      "WeightedScore": 3.1,
-      "Feasibility": {
-        "score": 4,
-        "auto": true
-      },
-      "Timing": {
-        "score": 3,
-        "auto": true,
-        "detectedYear": null,
-        "confidence": "no signal found - neutral default"
-      },
-      "GoToMarket": {
-        "score": 2,
-        "auto": true,
-        "avgHighSchoolSize": 665,
-        "highSchoolCount": 622
-      },
-      "LegislativeDirection": {
-        "score": 3,
-        "auto": true,
-        "label": "no pending activity",
-        "pendingBill": null
-      },
-      "TAM": {
-        "score": 3,
-        "auto": true,
-        "enrollment": 1426491
-      },
-      "DoormanCompatibility": "Ambiguous",
-      "BanType": "Local discretion",
-      "BillNumbers": "HB 4141 (2026)",
-      "Rank": 14
-    },
-    {
       "State": "North Carolina",
       "WeightedScore": 3.1,
       "Feasibility": {
@@ -10040,7 +11213,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Local discretion",
       "BillNumbers": "HB 959 (2025)",
-      "Rank": 15
+      "Rank": 14
     },
     {
       "State": "Ohio",
@@ -10064,8 +11237,8 @@
       "LegislativeDirection": {
         "score": 3,
         "auto": true,
-        "label": "no pending activity",
-        "pendingBill": null
+        "label": "pending bill(s) found, but no text available yet to read direction",
+        "pendingBill": "HB775"
       },
       "TAM": {
         "score": 3,
@@ -10075,7 +11248,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Local discretion",
       "BillNumbers": "HB 250 (2024) HB 96 (2025)",
-      "Rank": 16
+      "Rank": 15
     },
     {
       "State": "Oklahoma",
@@ -10099,8 +11272,8 @@
       "LegislativeDirection": {
         "score": 3,
         "auto": true,
-        "label": "no pending activity",
-        "pendingBill": null
+        "label": "pending bill(s) found, but no text available yet to read direction",
+        "pendingBill": "SB257"
       },
       "TAM": {
         "score": 2,
@@ -10110,7 +11283,7 @@
       "DoormanCompatibility": "Permitted",
       "BanType": "Soft",
       "BillNumbers": "SB 139 (2025) SB 1129 (2025) HB 1276 (2026)",
-      "Rank": 17
+      "Rank": 16
     },
     {
       "State": "Arizona",
@@ -10145,7 +11318,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "HB 2484 (2025)",
-      "Rank": 18
+      "Rank": 17
     },
     {
       "State": "Colorado",
@@ -10180,7 +11353,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Local discretion",
       "BillNumbers": "HB 1135 (2025)",
-      "Rank": 19
+      "Rank": 18
     },
     {
       "State": "Montana",
@@ -10204,8 +11377,8 @@
       "LegislativeDirection": {
         "score": 3,
         "auto": true,
-        "label": "no pending activity",
-        "pendingBill": null
+        "label": "pending bill(s) found, but no text available yet to read direction",
+        "pendingBill": "SB42"
       },
       "TAM": {
         "score": 1,
@@ -10215,7 +11388,7 @@
       "DoormanCompatibility": "No Law",
       "BanType": "None",
       "BillNumbers": "\u2014",
-      "Rank": 20
+      "Rank": 19
     },
     {
       "State": "North Dakota",
@@ -10250,7 +11423,7 @@
       "DoormanCompatibility": "Permitted",
       "BanType": "Soft",
       "BillNumbers": "HB 1160 (2025) SB 2354 (2025)",
-      "Rank": 21
+      "Rank": 20
     },
     {
       "State": "South Dakota",
@@ -10285,7 +11458,7 @@
       "DoormanCompatibility": "No Law",
       "BanType": "None",
       "BillNumbers": "\u2014",
-      "Rank": 22
+      "Rank": 21
     },
     {
       "State": "Virginia",
@@ -10309,8 +11482,8 @@
       "LegislativeDirection": {
         "score": 3,
         "auto": true,
-        "label": "no pending activity",
-        "pendingBill": null
+        "label": "pending bill(s) found, but no text available yet to read direction",
+        "pendingBill": "HB1600"
       },
       "TAM": {
         "score": 3,
@@ -10320,7 +11493,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "HB 1961 (2025) SB 108 (2026)",
-      "Rank": 23
+      "Rank": 22
     },
     {
       "State": "Kentucky",
@@ -10355,7 +11528,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "HB 266 (2000) HB 208 (2025)",
-      "Rank": 24
+      "Rank": 23
     },
     {
       "State": "South Carolina",
@@ -10390,7 +11563,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "HB 5100 (2024) HB 4025 (2025) HB 5126 (2026)",
-      "Rank": 25
+      "Rank": 24
     },
     {
       "State": "Utah",
@@ -10425,6 +11598,41 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "SB 178 (2025) SB 69 (2026)",
+      "Rank": 25
+    },
+    {
+      "State": "Michigan",
+      "WeightedScore": 2.85,
+      "Feasibility": {
+        "score": 4,
+        "auto": true
+      },
+      "Timing": {
+        "score": 2,
+        "auto": true,
+        "detectedYear": 2019,
+        "confidence": "detected"
+      },
+      "GoToMarket": {
+        "score": 2,
+        "auto": true,
+        "avgHighSchoolSize": 665,
+        "highSchoolCount": 622
+      },
+      "LegislativeDirection": {
+        "score": 3,
+        "auto": true,
+        "label": "pending bill(s) found, but no text available yet to read direction",
+        "pendingBill": "SB0234"
+      },
+      "TAM": {
+        "score": 3,
+        "auto": true,
+        "enrollment": 1426491
+      },
+      "DoormanCompatibility": "Ambiguous",
+      "BanType": "Local discretion",
+      "BillNumbers": "HB 4141 (2026)",
       "Rank": 26
     },
     {
@@ -10463,6 +11671,41 @@
       "Rank": 27
     },
     {
+      "State": "Illinois",
+      "WeightedScore": 2.8,
+      "Feasibility": {
+        "score": 4,
+        "auto": true
+      },
+      "Timing": {
+        "score": 3,
+        "auto": true,
+        "detectedYear": null,
+        "confidence": "no signal found - neutral default"
+      },
+      "GoToMarket": {
+        "score": 2,
+        "auto": true,
+        "avgHighSchoolSize": 853,
+        "highSchoolCount": 705
+      },
+      "LegislativeDirection": {
+        "score": 1,
+        "auto": true,
+        "label": "pending bill leans toward a physical-storage mandate",
+        "pendingBill": "HB5468"
+      },
+      "TAM": {
+        "score": 3,
+        "auto": true,
+        "enrollment": 1846264
+      },
+      "DoormanCompatibility": "Ambiguous",
+      "BanType": "Local discretion",
+      "BillNumbers": "SB 2427 (2026)",
+      "Rank": 28
+    },
+    {
       "State": "Indiana",
       "WeightedScore": 2.8,
       "Feasibility": {
@@ -10484,8 +11727,8 @@
       "LegislativeDirection": {
         "score": 3,
         "auto": true,
-        "label": "no pending activity",
-        "pendingBill": null
+        "label": "pending bill(s) found, but no text available yet to read direction",
+        "pendingBill": "SB0023"
       },
       "TAM": {
         "score": 3,
@@ -10495,7 +11738,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "SB 185 (2024) SB 78 (2026)",
-      "Rank": 28
+      "Rank": 29
     },
     {
       "State": "Nevada",
@@ -10530,7 +11773,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "AB 138 (2003) SB 444 (2025)",
-      "Rank": 29
+      "Rank": 30
     },
     {
       "State": "Tennessee",
@@ -10554,8 +11797,8 @@
       "LegislativeDirection": {
         "score": 3,
         "auto": true,
-        "label": "no pending activity",
-        "pendingBill": null
+        "label": "pending bill(s) found, but no text available yet to read direction",
+        "pendingBill": "SB0007"
       },
       "TAM": {
         "score": 3,
@@ -10565,7 +11808,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "HB 932 (2025)",
-      "Rank": 30
+      "Rank": 31
     },
     {
       "State": "Alabama",
@@ -10600,7 +11843,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "HB 166 (2025)",
-      "Rank": 31
+      "Rank": 32
     },
     {
       "State": "Minnesota",
@@ -10635,7 +11878,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "SB 3567 (2024)",
-      "Rank": 32
+      "Rank": 33
     },
     {
       "State": "Missouri",
@@ -10670,7 +11913,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "SB 68 (2025)",
-      "Rank": 33
+      "Rank": 34
     },
     {
       "State": "Wisconsin",
@@ -10705,7 +11948,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "AB 2 (2025)",
-      "Rank": 34
+      "Rank": 35
     },
     {
       "State": "Alaska",
@@ -10740,7 +11983,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "HB 57 (2025)",
-      "Rank": 35
+      "Rank": 36
     },
     {
       "State": "Arkansas",
@@ -10775,7 +12018,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "HB 1015 (2013) SB 142 (2025)",
-      "Rank": 36
+      "Rank": 37
     },
     {
       "State": "Idaho",
@@ -10810,7 +12053,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "SB 1032 (2025)",
-      "Rank": 37
+      "Rank": 38
     },
     {
       "State": "Kansas",
@@ -10845,7 +12088,7 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "HB 2299 (2026)",
-      "Rank": 38
+      "Rank": 39
     },
     {
       "State": "Maine",
@@ -10880,41 +12123,6 @@
       "DoormanCompatibility": "Ambiguous",
       "BanType": "Soft",
       "BillNumbers": "HB 809 (2025) HB 1491 (2026)",
-      "Rank": 39
-    },
-    {
-      "State": "New Hampshire",
-      "WeightedScore": 2.6,
-      "Feasibility": {
-        "score": 3,
-        "auto": true
-      },
-      "Timing": {
-        "score": 3,
-        "auto": true,
-        "detectedYear": null,
-        "confidence": "no signal found - neutral default"
-      },
-      "GoToMarket": {
-        "score": 2,
-        "auto": true,
-        "avgHighSchoolSize": 541,
-        "highSchoolCount": 98
-      },
-      "LegislativeDirection": {
-        "score": 3,
-        "auto": true,
-        "label": "no pending activity",
-        "pendingBill": null
-      },
-      "TAM": {
-        "score": 1,
-        "auto": true,
-        "enrollment": 166594
-      },
-      "DoormanCompatibility": "Ambiguous",
-      "BanType": "Soft",
-      "BillNumbers": "HB 2 (2025)",
       "Rank": 40
     },
     {
@@ -11079,8 +12287,8 @@
       "LegislativeDirection": {
         "score": 3,
         "auto": true,
-        "label": "no pending activity",
-        "pendingBill": null
+        "label": "pending bill(s) found, but no text available yet to read direction",
+        "pendingBill": "PR26-0748"
       },
       "TAM": {
         "score": 1,
@@ -11140,7 +12348,7 @@
       "Massachusetts",
       "New Jersey"
     ],
-    "generatedAt": "2026-12-30T22:04:44.296214+00:00",
+    "generatedAt": "2027-01-01T18:46:00.671793+00:00",
     "note": "All five factors are fully automatic and refresh nightly - Feasibility and TAM from the classification/enrollment data above, Timing from a best-effort bill-text date scan, Go-to-Market Concentration from NCES high-school-size data (Doorman sells school by school per the investment memo, not district by district), and Legislative Direction from reading each state's most-advanced pending bill through the same physical/software keyword scan used on enacted law."
   }
 }
